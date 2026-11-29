@@ -3584,5 +3584,78 @@
       "medio": "EFE vía Infobae",
       "url": "https://www.infobae.com/america/agencias/2026/11/26/china-pide-a-mexico-abordar-de-forma-objetiva-el-desequilibrio-comercial-bilateral/"
     }
+  },
+  {
+    "slug": "china-suspende-9-empacadoras-camaron-ecuador-revisar-antes-embarcar",
+    "titulo": "China suspende a otras nueve empacadoras de camarón de Ecuador: qué revisar antes de embarcar",
+    "tituloCorto": "China suspende más empacadoras de camarón",
+    "fecha": "2026-11-29",
+    "categoria": "Exportación",
+    "extracto": "Nueve empacadoras ecuatorianas quedaron suspendidas para vender camarón a China desde el 19 de noviembre y ya son 15 las plantas afectadas. Qué confirmar antes de embarcar.",
+    "descripcionSeo": "China suspende a nueve empacadoras de camarón de Ecuador por requisitos sanitarios. Qué revisar de la planta, el lote y los documentos antes de embarcar.",
+    "tituloSeo": "China suspende empacadoras de camarón de Ecuador",
+    "palabrasClave": [
+      "camarón ecuatoriano en China",
+      "empacadoras suspendidas GACC",
+      "metabisulfito de sodio camarón",
+      "exportar camarón a China",
+      "requisitos sanitarios China"
+    ],
+    "imagen": {
+      "src": "https://images.unsplash.com/photo-1565680018434-b513d5e5fd47?q=80&w=1600&auto=format&fit=crop",
+      "alt": "Camarones crudos en un recipiente"
+    },
+    "imagen2": {
+      "src": "https://images.unsplash.com/photo-1504309250229-4f08315f3b5c?q=80&w=1400&auto=format&fit=crop",
+      "alt": "Camarones expuestos en un mercado de pescado"
+    },
+    "cuerpo": [
+      "La Administración General de Aduanas de China suspendió a otras nueve empacadoras ecuatorianas de camarón, con efecto desde el 19 de noviembre de 2026, según informó Primicias con base en Undercurrent News. Con esta medida suman 15 las plantas afectadas.",
+      "Los motivos señalados son incumplimientos de requisitos sanitarios. El principal punto de discrepancia son los residuos de metabisulfito de sodio, un conservante que se usa para evitar la melanosis o ennegrecimiento del camarón; también está en discusión la detección del virus de la mancha blanca. Primicias explica además que China cambió su forma de analizar: ahora revisa cabezas y cáscaras, y no solo la carne.",
+      "El Heraldo reportó que, entre enero y septiembre de 2026, China rechazó 858 lotes de camarón ecuatoriano por residuos de metabisulfito, frente a 120 en todo 2025. El producto sigue siendo muy relevante para el país: la exportación total de camarón, a todos los destinos, sumó US$7.433 millones de enero a septiembre, un 20% más, según datos del Banco Central del Ecuador citados por Primicias.",
+      "Una recomendación de Linkit, no de las fuentes: antes de producir o embarcar para China, confirma que la planta siga habilitada y que los controles del lote cubran las mismas partes del camarón que revisa el comprador y la aduana de destino. Linkit acompaña a exportadores de Latinoamérica en la revisión de requisitos para China, con oficinas en China y Ecuador."
+    ],
+    "guia": {
+      "titulo": "Tres cosas que confirmar antes de embarcar",
+      "items": [
+        {
+          "titulo": "Estado de la planta",
+          "texto": "Verifica en el registro vigente de la Aduana de China que la empacadora esté habilitada. La lista puede cambiar, así que revísala otra vez cerca de la fecha de embarque."
+        },
+        {
+          "titulo": "Alcance del muestreo",
+          "texto": "Acuerda con tu laboratorio y tu comprador qué se analizará. Si el producto va con cabeza o cáscara, no te quedes solo con el resultado de la carne."
+        },
+        {
+          "titulo": "Resultados y documentos del lote",
+          "texto": "Comprueba que los resultados, el certificado sanitario, la etiqueta y los documentos comerciales correspondan al mismo lote y a la misma planta antes de que salga el contenedor."
+        }
+      ]
+    },
+    "datos": [
+      {
+        "dato": "Nueve empacadoras ecuatorianas de camarón quedaron suspendidas desde el 19 de noviembre de 2026; en total son 15 las plantas afectadas.",
+        "fuente": "Primicias (cita a Undercurrent News)"
+      },
+      {
+        "dato": "China rechazó 858 lotes de camarón ecuatoriano por residuos de metabisulfito de sodio entre enero y septiembre de 2026, frente a 120 en todo 2025.",
+        "fuente": "El Heraldo, con estadísticas de la Aduana de China (26 de noviembre de 2026)"
+      },
+      {
+        "dato": "La exportación total de camarón de Ecuador sumó US$7.433 millones de enero a septiembre de 2026, un 20% más que en el mismo período de 2025.",
+        "fuente": "Banco Central del Ecuador, citado por Primicias"
+      }
+    ],
+    "impacto": "Las fuentes no indican una fecha para levantar las suspensiones. La medida alcanza a plantas específicas y no equivale a un cierre del mercado chino para todo el camarón de Ecuador. Antes de comprometer un embarque, confirma la situación de tu planta en la fuente oficial. Las recomendaciones de revisión son de Linkit y no sustituyen el análisis de un laboratorio ni el criterio de la autoridad sanitaria.",
+    "servicio": {
+      "nombre": "Growth Partner: entrada a China para marcas de Latinoamérica",
+      "ruta": "/servicios/entrada-china",
+      "texto": "Te ayudamos a revisar los requisitos de China para tu producto, el registro ante sus autoridades y la documentación antes de embarcar, con equipo en nuestras oficinas de China y Ecuador. Linkit no garantiza la habilitación ni las ventas."
+    },
+    "tema": "exportacion",
+    "fuente": {
+      "medio": "Primicias",
+      "url": "https://www.primicias.ec/economia/empresas/china-suspende-nueve-empacadoras-camaron-ecuador-controles-sanitarios-137722/"
+    }
   }
 ]
