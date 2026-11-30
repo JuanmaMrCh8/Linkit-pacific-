@@ -3657,5 +3657,82 @@
       "medio": "Primicias",
       "url": "https://www.primicias.ec/economia/empresas/china-suspende-nueve-empacadoras-camaron-ecuador-controles-sanitarios-137722/"
     }
+  },
+  {
+    "slug": "colombia-importaciones-septiembre-china-revisar-antes-del-saldo",
+    "titulo": "Colombia importó 33,7% más en septiembre y China fue su principal proveedor: qué revisar antes de pagar el saldo",
+    "tituloCorto": "Colombia importa más: revisa antes de pagar",
+    "fecha": "2026-11-30",
+    "categoria": "Importación",
+    "extracto": "Las importaciones de Colombia crecieron 33,7% en septiembre de 2026 y China aportó 29,3% del total. Qué revisar de tu pedido antes de pagar el saldo y por qué las fotos no bastan.",
+    "descripcionSeo": "Colombia importó 33,7% más en septiembre y China aportó 29,3%. Qué revisar de tu pedido antes de pagar el saldo y por qué las fotos no bastan.",
+    "tituloSeo": "Importaciones de Colombia desde China: qué revisar",
+    "palabrasClave": [
+      "importaciones de Colombia",
+      "importar de China a Colombia",
+      "inspección pre-embarque",
+      "pago de saldo al proveedor",
+      "DANE septiembre 2026"
+    ],
+    "imagen": {
+      "src": "https://images.unsplash.com/photo-1587293852726-70cdb56c2866?q=80&w=1600&auto=format&fit=crop",
+      "alt": "Cajas de cartón almacenadas en estanterías de una bodega"
+    },
+    "imagen2": {
+      "src": "https://images.unsplash.com/photo-1672552226380-486fe900b322?q=80&w=1400&auto=format&fit=crop",
+      "alt": "Bodega con cajas y tarimas apiladas"
+    },
+    "cuerpo": [
+      "Colombia importó US$8.192,8 millones CIF en septiembre de 2026, un 33,7% más que en septiembre de 2025, según el DANE. Las manufacturas encabezaron las compras, con US$5.963,2 millones y un alza de 28,6%.",
+      "China fue el principal proveedor, con US$2.400,3 millones, equivalentes al 29,3% del total y un 37,9% más que un año antes. Estados Unidos ocupó el segundo lugar, con 21,1%. En el acumulado de enero a septiembre, las importaciones colombianas sumaron US$61.939,1 millones, un 19,2% más.",
+      "Las cifras describen el volumen del comercio; no dicen nada sobre la calidad de un pedido concreto. Una consideración de Linkit, no del DANE: quien compra más desde China tiene más lotes que revisar, y el momento útil para hacerlo es antes de pagar el saldo, cuando todavía se puede pedir una corrección.",
+      "Las fotos que envía el proveedor sirven como referencia, pero no reemplazan una inspección: muestran lo que se eligió fotografiar, no una muestra del lote. Linkit revisa la producción y la carga antes del embarque, con oficinas en China y Ecuador."
+    ],
+    "guia": {
+      "titulo": "Tres revisiones antes de pagar el saldo",
+      "items": [
+        {
+          "titulo": "Especificación acordada por escrito",
+          "texto": "Compara el producto terminado con la muestra aprobada y la ficha técnica: materiales, medidas, colores, funciones y accesorios."
+        },
+        {
+          "titulo": "Cantidad, empaque y marcado",
+          "texto": "Confirma que las unidades producidas coincidan con la orden y que cajas, etiquetas y marcas de embarque correspondan a lo pactado."
+        },
+        {
+          "titulo": "Inspección sobre una muestra del lote",
+          "texto": "Pide que la revisión se haga con la producción terminada o casi terminada, sobre cajas elegidas por quien inspecciona y no por la fábrica, y deja el pago del saldo condicionado a ese resultado."
+        }
+      ]
+    },
+    "datos": [
+      {
+        "dato": "Importaciones de Colombia en septiembre de 2026: US$8.192,8 millones CIF, 33,7% más que en septiembre de 2025.",
+        "fuente": "DANE, boletín de importaciones de septiembre de 2026; El Heraldo (19 de noviembre de 2026)"
+      },
+      {
+        "dato": "Importaciones desde China en septiembre de 2026: US$2.400,3 millones CIF, 29,3% del total y 37,9% más que un año antes. Estados Unidos aportó 21,1%.",
+        "fuente": "DANE, boletín de importaciones de septiembre de 2026"
+      },
+      {
+        "dato": "Manufacturas importadas en septiembre de 2026: US$5.963,2 millones CIF, un alza de 28,6%.",
+        "fuente": "DANE, boletín de importaciones de septiembre de 2026"
+      },
+      {
+        "dato": "Importaciones de enero a septiembre de 2026: US$61.939,1 millones CIF, 19,2% más que en el mismo periodo de 2025.",
+        "fuente": "DANE, boletín de importaciones de septiembre de 2026"
+      }
+    ],
+    "impacto": "Los datos son de septiembre de 2026 y corresponden a todas las importaciones de Colombia, no a un producto específico. Antes de transferir el saldo, revisa qué condiciones de calidad quedaron escritas en tu orden y quién las va a verificar. Las recomendaciones son de Linkit, no del DANE, y una inspección por muestreo reduce el riesgo pero no garantiza que todas las unidades estén sin defectos.",
+    "servicio": {
+      "nombre": "Inspecciones",
+      "ruta": "/inspecciones",
+      "texto": "Con el equipo de Linkit en China y Ecuador revisamos la producción y la carga antes del embarque, para que puedas decidir el pago del saldo con un reporte y no solo con las fotos del proveedor."
+    },
+    "tema": "importacion",
+    "fuente": {
+      "medio": "El Heraldo (datos del DANE)",
+      "url": "https://www.elheraldo.co/economia/2026/11/19/las-importaciones-de-colombia-crecen-mas-que-las-exportaciones-337-en-septiembre/"
+    }
   }
 ]
