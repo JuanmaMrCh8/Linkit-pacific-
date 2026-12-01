@@ -3734,5 +3734,86 @@
       "medio": "El Heraldo (datos del DANE)",
       "url": "https://www.elheraldo.co/economia/2026/11/19/las-importaciones-de-colombia-crecen-mas-que-las-exportaciones-337-en-septiembre/"
     }
+  },
+  {
+    "slug": "eeuu-propone-aranceles-exceso-capacidad-china-todavia-no-rigen",
+    "titulo": "EE. UU. propone nuevos aranceles a China y otras 13 economías: qué revisar mientras no rigen",
+    "tituloCorto": "EE. UU. propone aranceles: aún no rigen",
+    "fecha": "2026-12-01",
+    "categoria": "Regulatorio",
+    "extracto": "La oficina comercial de Estados Unidos propuso nuevos aranceles a China y otras 13 economías por exceso de capacidad industrial. Todavía no están vigentes: qué plantea, qué fechas siguen y qué revisar.",
+    "descripcionSeo": "EE. UU. propuso nuevos aranceles a China y otras 13 economías. Aún no rigen: qué plantea, qué fechas siguen y qué revisar antes de decidir.",
+    "tituloSeo": "Aranceles de EE. UU. propuestos a China: qué revisar",
+    "palabrasClave": [
+      "aranceles de Estados Unidos a China",
+      "Sección 301",
+      "exceso de capacidad industrial",
+      "USTR 2026",
+      "clasificación arancelaria"
+    ],
+    "imagen": {
+      "src": "https://images.unsplash.com/photo-1764082261579-09d3f61561b3?q=80&w=1600&auto=format&fit=crop",
+      "alt": "Buque portacontenedores atracado en un puerto con grúas"
+    },
+    "imagen2": {
+      "src": "https://images.unsplash.com/photo-1785314981488-8345bc70dc92?q=80&w=1400&auto=format&fit=crop",
+      "alt": "Pared de contenedores de carga apilados de varios colores"
+    },
+    "cuerpo": [
+      "El 25 de noviembre de 2026, la Oficina del Representante Comercial de Estados Unidos (USTR) concluyó que las prácticas de 14 economías relacionadas con el exceso de capacidad industrial permiten actuar bajo la Sección 301, y propuso nuevos aranceles. La lista incluye a China, la Unión Europea, Japón, Corea del Sur, India y Vietnam, entre otras. Son medidas propuestas: todavía no están en vigor.",
+      "Para China, el borrador distingue grupos de productos. Los que no figuran en los anexos A o B tendrían una tasa de hasta 20%, combinada con el arancel de la Sección 301 por trabajo forzoso; los del anexo A, un adicional de hasta 10%; y los del anexo B quedarían exentos solo de este nuevo cargo. Los demás aranceles que ya aplican se mantendrían. La USTR plantea además una alternativa de hasta 40% combinado si las conversaciones no avanzan.",
+      "México y Noruega también fueron investigados, pero la USTR no ha emitido una determinación sobre ellos por ahora. Los comentarios escritos se reciben hasta el 5 de enero de 2027 y la audiencia pública empieza el 25 de enero de 2027.",
+      "Una consideración de Linkit, no de la fuente: la propuesta trata sobre importaciones a Estados Unidos y no modifica por sí misma lo que cobra la aduana de un país latinoamericano. Conviene revisarla si tu empresa vende en ese mercado mercancía de origen chino o de otra de las economías incluidas."
+    ],
+    "guia": {
+      "titulo": "Tres revisiones antes de tomar decisiones",
+      "items": [
+        {
+          "titulo": "Destino y origen de la mercancía",
+          "texto": "Identifica qué productos terminan en Estados Unidos y cuál es su país de origen. Embarcar desde otro país no cambia por sí solo el origen."
+        },
+        {
+          "titulo": "Clasificación arancelaria y anexos",
+          "texto": "Confirma con tu agente aduanal la clasificación estadounidense de cada producto y revisa en qué anexo del borrador aparece, si aparece."
+        },
+        {
+          "titulo": "Cotizaciones con dos escenarios",
+          "texto": "Calcula el costo con lo vigente hoy y, por separado, con lo propuesto. Deja escrito en el contrato quién asume un cambio de arancel."
+        }
+      ]
+    },
+    "datos": [
+      {
+        "dato": "Propuesta anunciada el 25 de noviembre de 2026 para 14 economías; aún no está en vigor.",
+        "fuente": "Wiley, alerta sobre el anuncio de la USTR del 25 de noviembre de 2026"
+      },
+      {
+        "dato": "China, productos fuera de los anexos A y B: hasta 20% combinado con el arancel de la Sección 301 por trabajo forzoso. Anexo A: adicional de hasta 10%. Anexo B: exento solo del nuevo arancel.",
+        "fuente": "Wiley, alerta sobre el anuncio de la USTR del 25 de noviembre de 2026"
+      },
+      {
+        "dato": "Alternativa planteada para China si las conversaciones no avanzan: hasta 40% combinado.",
+        "fuente": "Wiley, alerta sobre el anuncio de la USTR del 25 de noviembre de 2026"
+      },
+      {
+        "dato": "México y Noruega: investigados, sin determinación por ahora.",
+        "fuente": "Wiley, alerta sobre el anuncio de la USTR del 25 de noviembre de 2026"
+      },
+      {
+        "dato": "Comentarios escritos hasta el 5 de enero de 2027; audiencia pública desde el 25 de enero de 2027.",
+        "fuente": "Wiley, alerta sobre el anuncio de la USTR del 25 de noviembre de 2026"
+      }
+    ],
+    "impacto": "Las tasas, los anexos y las fechas pueden cambiar durante la consulta. No traslades a tus precios un arancel propuesto como si ya se cobrara, pero tampoco cierres compras destinadas a Estados Unidos sin saber cómo te afectaría. Valida cada caso con tu agente aduanal. Las recomendaciones son de Linkit, no de la USTR ni de Wiley.",
+    "servicio": {
+      "nombre": "Aduanas y verificación documental",
+      "ruta": "/servicios/aduanas",
+      "texto": "Con el equipo de Linkit en China y Ecuador te ayudamos a ordenar la información de tu producto y a revisar la documentación de origen antes del embarque. La clasificación arancelaria oficial se valida con tu agente aduanal."
+    },
+    "tema": "regulatorio",
+    "fuente": {
+      "medio": "Wiley",
+      "url": "https://www.wiley.law/alert-USTR-Announces-Affirmative-Section-301-Determinations-and-Proposes-New-Tariffs-on-14-Trading-Partners-to-Address-Structural-Excess-Capacity"
+    }
   }
 ]
