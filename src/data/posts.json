@@ -3896,5 +3896,82 @@
       "medio": "CGTN",
       "url": "https://news.cgtn.com/news/2026-11-30/China-s-manufacturing-PMI-edges-up-to-49-4-in-November-1SulqtjWW6A/p.html"
     }
+  },
+  {
+    "slug": "flete-china-ecuador-115-por-ciento-septiembre-costo-importacion",
+    "titulo": "Ecuador: el flete por tonelada desde China subió 115% interanual en septiembre; qué revisar antes de pedir",
+    "tituloCorto": "Flete China-Ecuador: recalcula tu costo",
+    "fecha": "2026-12-06",
+    "categoria": "Importación",
+    "extracto": "El flete por tonelada de las importaciones desde China subió 115% interanual en septiembre, según un análisis citado por Primicias. Antes de tu próximo pedido, recalcula el costo puesto en bodega.",
+    "descripcionSeo": "El flete por tonelada desde China a Ecuador subió 115% interanual en septiembre de 2026. Qué revisar en tu costo antes de hacer el pedido.",
+    "tituloSeo": "Flete China-Ecuador +115%: recalcula tu costo",
+    "palabrasClave": [
+      "flete China Ecuador",
+      "flete marítimo",
+      "importar desde China",
+      "costo puesto en bodega",
+      "logística de importación"
+    ],
+    "imagen": {
+      "src": "https://images.unsplash.com/photo-1606185540834-d6e7483ee1a4?q=80&w=1600&auto=format&fit=crop",
+      "alt": "Buque de carga rojo y azul navegando durante el día"
+    },
+    "imagen2": {
+      "src": "https://images.unsplash.com/photo-1709804945989-c8be542e04db?q=80&w=1400&auto=format&fit=crop",
+      "alt": "Gran pila de cajas de mercancía dentro de una bodega"
+    },
+    "cuerpo": [
+      "El flete por tonelada de las importaciones ecuatorianas desde China subió 115% en septiembre de 2026 frente al mismo mes de 2025, según un análisis de la consultora Exponential Research citado por Primicias el 28 de noviembre. Para el conjunto de las importaciones del país, el flete promedio por tonelada aumentó 36,6%, de acuerdo con datos del Banco Central del Ecuador (BCE).",
+      "El alza no pesó igual en todas las mercancías. Según las cifras del BCE que recoge el medio, el flete por tonelada de los aparatos eléctricos subió 57% interanual y el de los plásticos, 53,4%. Son promedios de las importaciones de cada grupo, sin separar el país de origen.",
+      "Entre las causas, Exponential Research señala el encarecimiento de los combustibles por la guerra en Medio Oriente. Un operador logístico consultado por Primicias menciona además los feriados en China, la congestión, el adelanto de compras para la temporada navideña y el retiro de buques antiguos.",
+      "Una consideración de Linkit, no de las fuentes: el dato corresponde a septiembre y es un promedio por tonelada, no una tarifa vigente ni el valor de tu embarque. Si tu costeo aún usa el flete de un pedido anterior, conviene actualizarlo antes de confirmar la compra."
+    ],
+    "guia": {
+      "titulo": "Tres puntos a revisar antes de hacer el pedido",
+      "items": [
+        {
+          "titulo": "Flete cotizado y vigencia",
+          "texto": "Pide una cotización actual para tu ruta, con fecha de validez, el detalle de los recargos incluidos y las condiciones que pueden cambiarla."
+        },
+        {
+          "titulo": "Peso y volumen de la carga",
+          "texto": "Confirma con el proveedor el peso, las medidas de las cajas y la cantidad. Con esos datos se estima cuánto pesa el flete en cada producto."
+        },
+        {
+          "titulo": "Costo puesto en bodega",
+          "texto": "Vuelve a calcular producto, flete, seguro, tributos y gastos en destino. Decide con ese total, no solo con el precio de fábrica."
+        }
+      ]
+    },
+    "datos": [
+      {
+        "dato": "Flete por tonelada de las importaciones desde China: +115% interanual en septiembre de 2026.",
+        "fuente": "Primicias, con análisis de Exponential Research (28 de noviembre de 2026)"
+      },
+      {
+        "dato": "Flete promedio por tonelada de todas las importaciones de Ecuador: +36,6% interanual en septiembre de 2026.",
+        "fuente": "Primicias, con datos del Banco Central del Ecuador (28 de noviembre de 2026)"
+      },
+      {
+        "dato": "Flete por tonelada de aparatos eléctricos: +57% interanual en septiembre de 2026.",
+        "fuente": "Primicias, con datos del Banco Central del Ecuador (28 de noviembre de 2026)"
+      },
+      {
+        "dato": "Flete por tonelada de plásticos: +53,4% interanual en septiembre de 2026.",
+        "fuente": "Primicias, con datos del Banco Central del Ecuador (28 de noviembre de 2026)"
+      }
+    ],
+    "impacto": "Si compras en China para Ecuador, un flete desactualizado puede alterar el margen que habías calculado. Cotiza antes de pedir, coordina la fecha en que la carga estará lista y evalúa si conviene consolidar mercancía de varios proveedores. Las recomendaciones son de Linkit, no de las fuentes; consolidar no siempre reduce el costo y debe calcularse en cada caso.",
+    "servicio": {
+      "nombre": "Logística",
+      "ruta": "/servicios/logistica",
+      "texto": "Con el equipo de Linkit en China y Ecuador cotizamos el transporte, coordinamos la consolidación de la carga y damos seguimiento al embarque, para que calcules tu pedido con información actual."
+    },
+    "tema": "importacion",
+    "fuente": {
+      "medio": "Primicias",
+      "url": "https://www.primicias.ec/economia/china-flete-maritimo-importaciones-ecuador-combustibles-carros-138131/"
+    }
   }
 ]
