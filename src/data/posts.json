@@ -3973,5 +3973,86 @@
       "medio": "Primicias",
       "url": "https://www.primicias.ec/economia/china-flete-maritimo-importaciones-ecuador-combustibles-carros-138131/"
     }
+  },
+  {
+    "slug": "mexico-antidumping-vajillas-ceramica-porcelana-china-valor-por-kilo",
+    "titulo": "México fija cuota antidumping a las vajillas de cerámica y porcelana de China: calcula tu valor por kilo antes de pedir",
+    "tituloCorto": "Vajillas de China a México: calcula tu valor por kilo",
+    "fecha": "2026-12-07",
+    "categoria": "Regulatorio",
+    "extracto": "México confirmó una cuota compensatoria definitiva a vajillas y piezas sueltas de cerámica y porcelana de China, vigente desde el 1 de diciembre. Se cobra según el valor en aduana por kilo, no por pieza.",
+    "descripcionSeo": "México aplica desde el 1 de diciembre de 2026 una cuota antidumping definitiva a vajillas de cerámica y porcelana de China. Qué calcular antes de pedir.",
+    "tituloSeo": "Antidumping México a vajillas de China: valor por kilo",
+    "palabrasClave": [
+      "antidumping México vajillas China",
+      "cuota compensatoria cerámica porcelana",
+      "importar vajillas desde China",
+      "valor en aduana por kilo",
+      "verificación de origen y peso"
+    ],
+    "imagen": {
+      "src": "https://images.unsplash.com/photo-1551807305-baa15a10803f?q=80&w=1600&auto=format&fit=crop",
+      "alt": "Vista cenital de un juego de vajilla de cerámica sobre una mesa"
+    },
+    "imagen2": {
+      "src": "https://images.unsplash.com/photo-1484632105053-8662f3194e7f?q=80&w=1400&auto=format&fit=crop",
+      "alt": "Platos y platillos de cerámica de distintos colores apilados"
+    },
+    "cuerpo": [
+      "México publicó el 30 de noviembre de 2026 en su Diario Oficial de la Federación (DOF) una cuota compensatoria definitiva para vajillas y piezas sueltas de cerámica y porcelana originarias de China. La medida rige desde el 1 de diciembre y confirma la resolución preliminar de febrero de 2026, según el DOF y el análisis de CJ Aduanero.",
+      "La cuota no es un porcentaje sobre el precio. Se cobra cuando el valor en aduana por kilo queda por debajo de un precio de referencia de US$2,61 por kilo; en ese caso, el importador paga la diferencia. El monto no puede superar el margen de dumping de cada empresa exportadora. Los márgenes identificados en la investigación van de US$1,73 a US$5,78 por kilo, pero son cifras históricas del periodo analizado (abril de 2011 a marzo de 2012), no tasas vigentes por proveedor.",
+      "El DOF señala las fracciones arancelarias 6911.10.01, 6912.00.03 y 6912.00.99, o cualquier otra por la que ingrese el producto. La cuota se determina por origen chino, sin importar el país desde el cual se embarque o comercialice la mercancía; el importador puede quedar fuera solo si acredita que el origen es otro país. Hay una excepción documentada para tazas de sublimación sin decorar, con recubrimiento polimérico o de poliéster, y exige conservar los documentos que la respalden.",
+      "Una consideración de Linkit, no de las fuentes: la medida aplica únicamente a México, y cotizar la vajilla por pieza no alcanza. Para saber si tu pedido queda bajo el precio de referencia necesitas el peso real de cada pieza y de la carga, y ese dato conviene confirmarlo en una inspección antes del embarque."
+    ],
+    "guia": {
+      "titulo": "Tres puntos a revisar antes de pedir vajilla a China para México",
+      "items": [
+        {
+          "titulo": "Valor en aduana por kilo",
+          "texto": "Divide el valor de la factura entre los kilos del pedido y compáralo con el precio de referencia de US$2,61 por kilo. Si queda por debajo, la diferencia se paga al importar."
+        },
+        {
+          "titulo": "Peso unitario verificado",
+          "texto": "Pide al proveedor el peso de cada pieza y de la caja, y confírmalo en la inspección con una báscula. Un peso distinto al cotizado cambia el valor por kilo."
+        },
+        {
+          "titulo": "Exportador y origen documentados",
+          "texto": "Solicita la razón social de la fábrica exportadora y la documentación de origen. Según el DOF, el monto máximo depende del margen de cada exportador, y cambiar el país de embarque no evita la cuota."
+        }
+      ]
+    },
+    "datos": [
+      {
+        "dato": "Precio de referencia: US$2,61 por kilo; si el valor en aduana por kilo es menor, el importador paga la diferencia.",
+        "fuente": "CJ Aduanero, con base en el DOF (30 de noviembre de 2026)"
+      },
+      {
+        "dato": "El monto no puede superar el margen de dumping de cada exportador; los márgenes de la investigación van de US$1,73 a US$5,78 por kilo (periodo analizado: abril de 2011 a marzo de 2012).",
+        "fuente": "CJ Aduanero y DOF"
+      },
+      {
+        "dato": "Fracciones arancelarias señaladas: 6911.10.01, 6912.00.03 y 6912.00.99, o cualquier otra por la que ingrese el producto.",
+        "fuente": "DOF (30 de noviembre de 2026)"
+      },
+      {
+        "dato": "Vigencia desde el 1 de diciembre de 2026; se determina por origen chino, sin importar el país desde el que se embarque la mercancía.",
+        "fuente": "DOF y CJ Aduanero"
+      },
+      {
+        "dato": "Excepción documentada para tazas de sublimación sin decorar con recubrimiento polimérico o de poliéster.",
+        "fuente": "DOF (30 de noviembre de 2026)"
+      }
+    ],
+    "impacto": "Si vendes vajilla china en México, una cotización por pieza puede ocultar un valor por kilo por debajo del precio de referencia y generar una diferencia a pagar en aduana. Calcula el valor por kilo, verifica el peso real en inspección y documenta exportador y origen antes de confirmar el pedido. Las recomendaciones son de Linkit, no de las fuentes; la medida solo aplica a México y la interpretación oficial se valida con tu agente aduanal.",
+    "servicio": {
+      "nombre": "Inspección preembarque y control de calidad",
+      "ruta": "/inspecciones",
+      "texto": "Con el equipo de Linkit en China y Ecuador verificamos el peso, el embalaje y la documentación de tu carga antes del embarque, para que decidas cada pago con información de tu propio pedido."
+    },
+    "tema": "regulatorio",
+    "fuente": {
+      "medio": "CJ Aduanero, con base en el Diario Oficial de la Federación (DOF)",
+      "url": "https://blog.cjaduanero.com/mexico-confirma-cuota-compensatoria-definitiva-a-vajillas-de-ceramica-y-porcelana-originarias-de-china/"
+    }
   }
 ]
