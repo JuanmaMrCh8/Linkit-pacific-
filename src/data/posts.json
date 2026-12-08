@@ -4054,5 +4054,86 @@
       "medio": "CJ Aduanero, con base en el Diario Oficial de la Federación (DOF)",
       "url": "https://blog.cjaduanero.com/mexico-confirma-cuota-compensatoria-definitiva-a-vajillas-de-ceramica-y-porcelana-originarias-de-china/"
     }
+  },
+  {
+    "slug": "brasil-antidumping-acero-laminado-caliente-china-productor",
+    "titulo": "Brasil aplica antidumping definitivo al acero plano en caliente de China: confirma quién lo fabrica antes de pedir",
+    "tituloCorto": "Acero de China a Brasil: confirma el fabricante",
+    "fecha": "2026-12-08",
+    "categoria": "Regulatorio",
+    "extracto": "Brasil fijó un derecho antidumping definitivo a los laminados planos en caliente de China. Se cobra por tonelada y el monto cambia según la empresa productora o exportadora.",
+    "descripcionSeo": "Brasil aplica antidumping definitivo al acero plano en caliente de China: de US$221,05 a US$530,37 por tonelada según la empresa. Qué revisar.",
+    "tituloSeo": "Antidumping Brasil al acero de China en caliente",
+    "palabrasClave": [
+      "antidumping Brasil acero China",
+      "laminados planos en caliente",
+      "Resolución Gecex 988",
+      "importar acero desde China",
+      "verificación de fabricante"
+    ],
+    "imagen": {
+      "src": "https://images.unsplash.com/photo-1697698532634-ea59b636ccea?q=80&w=1600&auto=format&fit=crop",
+      "alt": "Bobinas de acero alineadas dentro de una bodega industrial"
+    },
+    "imagen2": {
+      "src": "https://images.unsplash.com/photo-1697698532602-ccf880036281?q=80&w=1400&auto=format&fit=crop",
+      "alt": "Rollos de acero almacenados, en blanco y negro"
+    },
+    "cuerpo": [
+      "Brasil estableció un derecho antidumping definitivo sobre los productos planos de hierro o acero laminados en caliente originarios de China. La medida consta en la Resolución Gecex 988, firmada el 27 de noviembre de 2026 y publicada el 2 de diciembre en el Diário Oficial da União. Rige desde su publicación y puede mantenerse hasta cinco años.",
+      "El derecho no es un porcentaje: es un monto fijo en dólares por tonelada que depende de la empresa productora o exportadora. Es de US$221,05 para las firmas del grupo encabezado por Baoshan Iron & Steel (Baosteel), de US$268,37 para una amplia lista de empresas identificadas por su nombre y de US$530,37 para dos compañías señaladas y para todas las demás.",
+      "La resolución abarca laminados en caliente sin chapado ni revestimiento: en rollo, de cualquier espesor, y sin enrollar, de espesor inferior a 4,75 mm. La clasificación NCM que acompaña la norma es referencial y no cambia el alcance. Si un producto ya paga el antidumping de chapas gruesas (Resolución Gecex 789/2025), prevalece esa medida y los dos derechos no se acumulan.",
+      "Una consideración de Linkit, no de las fuentes: esta medida aplica únicamente a Brasil. Para importadores de acero, comparar solo el precio de fábrica puede llevar a una mala decisión; conviene saber qué empresa produce, cuál exporta y qué derecho le corresponde antes de confirmar el pedido."
+    ],
+    "guia": {
+      "titulo": "Tres puntos a revisar antes de pedir acero a China para Brasil",
+      "items": [
+        {
+          "titulo": "Quién fabrica y quién exporta",
+          "texto": "Pide la razón social exacta de la planta productora y de la empresa que factura, y compárala con la lista de la resolución. Un nombre que no figura cae en el grupo de las demás empresas."
+        },
+        {
+          "titulo": "Ficha técnica del producto",
+          "texto": "Confirma espesor, ancho, presentación (en rollo o sin enrollar) y si lleva recubrimiento. De eso depende que la mercancía entre o no en el alcance."
+        },
+        {
+          "titulo": "Costo con el derecho incluido",
+          "texto": "Multiplica las toneladas del pedido por el monto que corresponde a la empresa y súmalo a tu costo puesto en Brasil. Valida el cálculo y la clasificación con tu despachante."
+        }
+      ]
+    },
+    "datos": [
+      {
+        "dato": "Derecho antidumping definitivo por empresa: US$221,05, US$268,37 o US$530,37 por tonelada; el monto más alto aplica también a las demás empresas no nombradas.",
+        "fuente": "Resolución Gecex 988 (27 de noviembre de 2026)"
+      },
+      {
+        "dato": "Vigencia de hasta cinco años, desde su publicación el 2 de diciembre de 2026.",
+        "fuente": "Resolución Gecex 988, publicada en el Diário Oficial da União"
+      },
+      {
+        "dato": "Producto: laminados planos en caliente sin chapado ni revestimiento originarios de China; en rollo de cualquier espesor y sin enrollar de menos de 4,75 mm.",
+        "fuente": "Resolución Gecex 988"
+      },
+      {
+        "dato": "Posiciones referenciales dentro de las partidas NCM 7208, 7211, 7225 y 7226.",
+        "fuente": "Resolución Gecex 988"
+      },
+      {
+        "dato": "No se acumula con el antidumping de chapas gruesas: en los casos cubiertos por ambos prevalece la Resolución Gecex 789/2025.",
+        "fuente": "Resolución Gecex 988"
+      }
+    ],
+    "impacto": "Si compras acero plano chino para Brasil, la diferencia entre proveedores ya no es solo el precio: el derecho por tonelada cambia según quién produce y exporta. Verifica la razón social, la ficha técnica y el costo con el derecho incluido antes de pagar el anticipo. Las recomendaciones son de Linkit, no de las fuentes; la medida solo aplica a Brasil y su aplicación a tu producto se valida con tu despachante de aduanas.",
+    "servicio": {
+      "nombre": "Sourcing y verificación de proveedores",
+      "ruta": "/servicios/sourcing",
+      "texto": "Con el equipo de Linkit en China y Ecuador identificamos quién fabrica realmente tu producto y revisamos sus documentos, para que compares proveedores con información completa antes de pagar."
+    },
+    "tema": "regulatorio",
+    "fuente": {
+      "medio": "Prensa Mercosur, que reproduce la Resolución Gecex 988",
+      "url": "https://prensamercosur.org/2026/12/02/china-resolucao-gecex-no-988-de-27-de-novembro-de-2026/"
+    }
   }
 ]
