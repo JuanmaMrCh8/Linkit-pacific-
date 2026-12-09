@@ -4135,5 +4135,82 @@
       "medio": "Prensa Mercosur, que reproduce la Resolución Gecex 988",
       "url": "https://prensamercosur.org/2026/12/02/china-resolucao-gecex-no-988-de-27-de-novembro-de-2026/"
     }
+  },
+  {
+    "slug": "china-mas-compras-agro-brasil-mercosur-requisitos-por-producto",
+    "titulo": "China quiere comprar más agro a Brasil y mirar al Mercosur: el interés todavía no es permiso para exportar",
+    "tituloCorto": "Agro hacia China: interés no es permiso",
+    "fecha": "2026-12-09",
+    "categoria": "Exportación",
+    "extracto": "El embajador de China en Brasil afirmó que su país quiere comprar más productos agrícolas brasileños y ampliar el diálogo con el Mercosur. Antes de ofrecer, cada producto debe cumplir sus propios requisitos.",
+    "descripcionSeo": "China quiere comprar más agro a Brasil y explorar cooperación con el Mercosur. Qué revisar de protocolo, registro y comprador antes de exportar.",
+    "tituloSeo": "Exportar agro a China: interés no es permiso",
+    "palabrasClave": [
+      "exportar a China",
+      "agro de Brasil",
+      "Mercosur y China",
+      "protocolo sanitario China",
+      "requisitos para exportar alimentos"
+    ],
+    "imagen": {
+      "src": "https://images.unsplash.com/photo-1696124651786-218e47e63c73?q=80&w=1600&auto=format&fit=crop",
+      "alt": "Vainas de soya en un campo de cultivo"
+    },
+    "imagen2": {
+      "src": "https://images.unsplash.com/photo-1565273975921-c884f2b703df?q=80&w=1400&auto=format&fit=crop",
+      "alt": "Dos sacos con granos de café, uno junto al otro"
+    },
+    "cuerpo": [
+      "China quiere aumentar sus compras de productos agrícolas brasileños y explorar nuevas formas de cooperación con el Mercosur. Así lo planteó su embajador en Brasil, Zhu Qingqiao, en la conferencia anual del Consejo Empresarial Brasil-China, en São Paulo, según publicó ANSA Latina el 1 de diciembre de 2026. También señaló que China seguirá ampliando el acceso a su mercado durante su plan quinquenal 2026-2030.",
+      "A productos que Brasil ya le vende, como soya, carne bovina, aves, algodón y azúcar, se suman mayores compras de maíz, sorgo, café, sésamo, fruta congelada, alimentos para animales y productos pesqueros. De enero a octubre, el comercio entre ambos países llegó a US$187.800 millones, un 21,8% más que en el mismo periodo de 2025, con un superávit de US$41.200 millones para Brasil.",
+      "La misma nota muestra que las aperturas llegan producto por producto: un protocolo sanitario firmado en julio permitió exportar cálculos biliares bovinos, usados en la medicina tradicional china, y en septiembre se firmó un acuerdo revisado para las vísceras de cerdo.",
+      "Una consideración de Linkit, no de las fuentes: lo anunciado es una intención, no una apertura automática, y lo dicho sobre Brasil no habilita a exportadores de otros países. Antes de ofrecer, conviene confirmar qué exige China para tu producto y tu país de origen."
+    ],
+    "guia": {
+      "titulo": "Tres pasos antes de ofrecer tu producto a un comprador chino",
+      "items": [
+        {
+          "titulo": "Protocolo para tu producto y origen",
+          "texto": "Verifica con la autoridad sanitaria de tu país si existe acceso vigente para ese producto específico. Que otro país o un producto parecido lo tenga no basta."
+        },
+        {
+          "titulo": "Registro y etiquetado",
+          "texto": "Confirma si tu planta o empresa debe registrarse ante las autoridades de China y qué exige el etiquetado, antes de producir o embarcar."
+        },
+        {
+          "titulo": "Información para el comprador",
+          "texto": "Prepara ficha técnica, volumen disponible, temporada, certificados con su fecha de vigencia y fotos reales del producto y del empaque."
+        }
+      ]
+    },
+    "datos": [
+      {
+        "dato": "China planea comprar más productos agrícolas brasileños y ampliar el diálogo con el Mercosur, según su embajador en Brasil, Zhu Qingqiao.",
+        "fuente": "ANSA Latina (1 de diciembre de 2026)"
+      },
+      {
+        "dato": "Comercio Brasil-China de enero a octubre: US$187.800 millones, +21,8% frente al mismo periodo de 2025; superávit de Brasil de US$41.200 millones.",
+        "fuente": "ANSA Latina"
+      },
+      {
+        "dato": "China está ampliando sus compras de maíz, sorgo, café, sésamo, fruta congelada, alimentos para animales y productos pesqueros.",
+        "fuente": "ANSA Latina"
+      },
+      {
+        "dato": "Aperturas por producto: protocolo sanitario de julio para cálculos biliares bovinos y acuerdo revisado de septiembre para vísceras de cerdo.",
+        "fuente": "ANSA Latina"
+      }
+    ],
+    "impacto": "Si exportas alimentos o productos agrícolas desde Latinoamérica, este anuncio es una señal para prepararte, no un permiso para embarcar. Revisa protocolo, registro y etiquetado de tu producto antes de comprometer volumen con un comprador. Las recomendaciones son de Linkit, no de las fuentes.",
+    "servicio": {
+      "nombre": "Growth Partner: entrada a China para marcas de Latinoamérica",
+      "ruta": "/servicios/entrada-china",
+      "texto": "Te ayudamos a revisar los requisitos de China para tu producto y a preparar la información para compradores, con equipo en nuestras oficinas de China y Ecuador. Linkit no garantiza la habilitación ni las ventas."
+    },
+    "tema": "exportacion",
+    "fuente": {
+      "medio": "ANSA Latina",
+      "url": "https://www.ansalatina.com/americalatina/noticia/latinoamerica/2026/12/01/china-busca-nuevas-formas-de-cooperacion-comercial-con-el-mercosur_3be11ce6-573d-4462-85ec-e21a5f4fcd01.html"
+    }
   }
 ]
