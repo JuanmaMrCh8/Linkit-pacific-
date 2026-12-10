@@ -4212,5 +4212,82 @@
       "medio": "ANSA Latina",
       "url": "https://www.ansalatina.com/americalatina/noticia/latinoamerica/2026/12/01/china-busca-nuevas-formas-de-cooperacion-comercial-con-el-mercosur_3be11ce6-573d-4462-85ec-e21a5f4fcd01.html"
     }
+  },
+  {
+    "slug": "cerezas-chile-primer-barco-directo-china-revisar-antes-del-pico",
+    "titulo": "Llegó a China el primer barco directo de cerezas chilenas de la temporada: qué revisar antes del pico",
+    "tituloCorto": "Cerezas a China: antes del pico",
+    "fecha": "2026-12-10",
+    "categoria": "Exportación",
+    "extracto": "El primer servicio directo Cherry Express de la temporada atracó en Nansha con más de 200 contenedores de cerezas chilenas. Con el pico por delante, conviene tener listas la revisión en origen y la recepción.",
+    "descripcionSeo": "Llegó a China el primer Cherry Express de la temporada. Qué revisar en origen y cómo preparar la recepción antes del pico de cerezas chilenas.",
+    "tituloSeo": "Cerezas a China: qué revisar antes del pico",
+    "palabrasClave": [
+      "exportar cerezas a China",
+      "Cherry Express",
+      "puerto de Nansha",
+      "control de calidad de fruta",
+      "cerezas chilenas"
+    ],
+    "imagen": {
+      "src": "https://images.unsplash.com/photo-1625419301434-e6f9f0587b7c?q=80&w=1600&auto=format&fit=crop",
+      "alt": "Cerezas rojas recién cosechadas en una caja de madera"
+    },
+    "imagen2": {
+      "src": "https://images.unsplash.com/photo-1782398138711-72c37bce4b38?q=80&w=1400&auto=format&fit=crop",
+      "alt": "Vista aérea de un puerto con contenedores de colores"
+    },
+    "cuerpo": [
+      "La noche del martes 1 de diciembre llegó al puerto de Nansha, en Guangzhou, el primer servicio marítimo directo Cherry Express de la temporada 2026/27, según Xinhua. El buque llevaba más de 200 contenedores, unas 3.700 toneladas de cerezas, y cruzó el Pacífico en 22 días desde el puerto chileno de San Antonio.",
+      "La fruta, procedente de Rancagua y Curicó y principalmente de las variedades Santina y Royal Dawn, empezó a distribuirse al día siguiente hacia los principales mercados mayoristas de China. Para la temporada se prevén 19 viajes de este servicio a Nansha, con unos cuatro barcos por semana en el momento más alto.",
+      "Lo fuerte todavía está por venir: el pico de llegadas a China se espera entre mediados de diciembre y mediados o finales de enero. La misma nota recoge el pronóstico de la Asociación de Exportadores de Frutas de Chile: unas 667.000 toneladas exportadas, un 16% más que la temporada anterior, con cerca del 90% destinado a China.",
+      "Una consideración de Linkit, no de la fuente: cuando llegan muchos embarques en pocas semanas, un problema detectado en destino deja poco margen para corregir. Conviene revisar la fruta y los documentos en origen, y acordar antes del zarpe quién recibe la carga y qué pasa si hay un reclamo."
+    ],
+    "guia": {
+      "titulo": "Tres cosas que dejar listas antes del pico",
+      "items": [
+        {
+          "titulo": "Revisión en origen con criterios por escrito",
+          "texto": "Acuerda con el comprador calibre, condición, color y temperatura de la fruta, y registra la revisión con fotos antes de cerrar el contenedor."
+        },
+        {
+          "titulo": "Documentos y registro vigentes",
+          "texto": "Confirma que el huerto y el empaque cuenten con la habilitación que exige China y que los certificados coincidan con la carga que se embarca."
+        },
+        {
+          "titulo": "Plan de recepción en destino",
+          "texto": "Define por escrito quién despacha en aduana, quién recibe, a qué mercado va la fruta, en qué plazo se informa un reclamo y con qué evidencia."
+        }
+      ]
+    },
+    "datos": [
+      {
+        "dato": "El primer Cherry Express de la temporada 2026/27 llegó a Nansha con más de 200 contenedores y unas 3.700 toneladas, tras 22 días de travesía desde San Antonio.",
+        "fuente": "Xinhua en español (3 de diciembre de 2026)"
+      },
+      {
+        "dato": "Se prevén 19 viajes Cherry Express a Nansha en la temporada, con unos cuatro barcos por semana en el momento más alto.",
+        "fuente": "Xinhua en español"
+      },
+      {
+        "dato": "El pico de llegadas a China se espera entre mediados de diciembre de 2026 y mediados o finales de enero de 2027.",
+        "fuente": "Xinhua en español"
+      },
+      {
+        "dato": "Pronóstico de temporada: unas 667.000 toneladas exportadas, un 16% más, con cerca del 90% destinado a China.",
+        "fuente": "Asociación de Exportadores de Frutas de Chile, vía Xinhua"
+      }
+    ],
+    "impacto": "Si exportas fruta fresca a China, la temporada alta no es el momento de improvisar: define los criterios de calidad, ordena los documentos y acuerda la recepción antes de embarcar. Las recomendaciones son de Linkit, no de la fuente.",
+    "servicio": {
+      "nombre": "Growth Partner: entrada a China para marcas de Latinoamérica",
+      "ruta": "/servicios/entrada-china",
+      "texto": "Te ayudamos a ordenar los requisitos de China para tu producto y a planificar la logística y la recepción, con equipo en nuestras oficinas de China y Ecuador. Linkit no garantiza plazos de navieras, habilitaciones ni ventas."
+    },
+    "tema": "exportacion",
+    "fuente": {
+      "medio": "Xinhua en español",
+      "url": "http://spanish.xinhuanet.com/20261203/601ce32332a846a28d631d3b555acb35/c.html"
+    }
   }
 ]
