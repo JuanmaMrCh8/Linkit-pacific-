@@ -4289,5 +4289,82 @@
       "medio": "Xinhua en español",
       "url": "http://spanish.xinhuanet.com/20261203/601ce32332a846a28d631d3b555acb35/c.html"
     }
+  },
+  {
+    "slug": "mexico-prorroga-cuotas-lamina-acero-frio-china-verificar-fabricante",
+    "titulo": "México prorroga cinco años las cuotas a la lámina de acero en frío de China: qué verificar antes de cotizar",
+    "tituloCorto": "Acero chino en México: la cuota",
+    "fecha": "2026-12-12",
+    "categoria": "Regulatorio",
+    "extracto": "México prorrogó por cinco años las cuotas compensatorias a la lámina de acero rolada en frío de origen chino. El porcentaje cambia según el fabricante, así que cotizar solo por precio de fábrica deja un hueco.",
+    "descripcionSeo": "México prorrogó cinco años las cuotas al acero laminado en frío de China, de 65,99% a 103,41%. Qué verificar del fabricante antes de cotizar.",
+    "tituloSeo": "Acero chino en México: qué verificar antes de cotizar",
+    "palabrasClave": [
+      "cuota compensatoria acero China",
+      "lámina rolada en frío",
+      "importar acero a México",
+      "verificar fabricante",
+      "certificado de origen"
+    ],
+    "imagen": {
+      "src": "https://images.unsplash.com/photo-1736793513114-ba3d41fec65a?q=80&w=1600&auto=format&fit=crop",
+      "alt": "Bobina de acero en una planta industrial"
+    },
+    "imagen2": {
+      "src": "https://images.unsplash.com/photo-1718247898951-3233995ee2f6?q=80&w=1400&auto=format&fit=crop",
+      "alt": "Buque portacontenedores cargado de contenedores de colores navegando por un puerto"
+    },
+    "cuerpo": [
+      "La Secretaría de Economía de México publicó en el Diario Oficial de la Federación (DOF) la prórroga por cinco años de las cuotas compensatorias a la lámina de acero rolada en frío de origen chino. La medida rige desde el 10 de diciembre, según Ámbito México y Milenio. No es una medida nueva: prorroga una que está vigente desde 2015.",
+      "La cuota no es única. Cambia según la empresa que fabrica el acero: 65,99% para Baoshan, 82,08% para Tangshan y 103,41% para Shougang y las demás empresas exportadoras, de acuerdo con Ámbito, que cita la resolución del DOF. Además, la cuota se suma al arancel general de 35% que México aplica desde enero de 2026.",
+      "La medida alcanza a la lámina de 0,5 a 3 mm de espesor y 600 mm o más de ancho, clasificada en las fracciones 7209.16.01, 7209.17.01 y 7225.50.91. Solo queda exento quien acredite que el origen del acero no es China. Por eso, dos cotizaciones con el mismo precio de fábrica pueden terminar con costos de importación muy distintos, según quién produzca la lámina.",
+      "Para un importador mexicano, la pregunta útil antes de cerrar un pedido no es solo cuánto cuesta la tonelada en fábrica, sino qué fabricante la produce y qué cuota le corresponde."
+    ],
+    "guia": {
+      "titulo": "Tres cosas que verificar antes de cotizar acero a México",
+      "items": [
+        {
+          "titulo": "Quién fabrica realmente el acero",
+          "texto": "Pide el nombre del fabricante y el certificado de molino, y confirma que quien factura es quien produce. La cuota depende de la empresa fabricante."
+        },
+        {
+          "titulo": "Fracción, espesor y ancho",
+          "texto": "Revisa que el producto coincida con la descripción de la resolución (espesor, ancho y fracción arancelaria) antes de dar por buena una cuota. Consulta el texto completo de la resolución antes de citar una fracción."
+        },
+        {
+          "titulo": "Origen documentado",
+          "texto": "Cambiar el país de embarque no cambia el origen del acero. Si un proveedor sostiene que el origen no es China, la exención exige acreditarlo con documentos."
+        }
+      ]
+    },
+    "datos": [
+      {
+        "dato": "Cuotas compensatorias prorrogadas por cinco años: Baoshan 65,99%; Tangshan 82,08%; Shougang y demás empresas exportadoras 103,41%.",
+        "fuente": "Ámbito México, con la resolución del DOF (diciembre de 2026)"
+      },
+      {
+        "dato": "Las cuotas se suman al arancel general de 35% vigente desde enero de 2026.",
+        "fuente": "Ámbito México y Milenio"
+      },
+      {
+        "dato": "Producto cubierto: lámina de 0,5 a 3 mm de espesor y 600 mm o más de ancho, en las fracciones 7209.16.01, 7209.17.01 y 7225.50.91.",
+        "fuente": "Ámbito México"
+      },
+      {
+        "dato": "Está exento solo quien acredite que el origen del acero no es China.",
+        "fuente": "Ámbito México y Milenio"
+      }
+    ],
+    "impacto": "Si compras lámina de acero para México, compara cotizaciones por fabricante y por costo total de importación, no solo por precio de fábrica. La medida aplica solo a México. Las recomendaciones son de Linkit, no de la fuente.",
+    "servicio": {
+      "nombre": "Sourcing y verificación de proveedores",
+      "ruta": "/servicios/sourcing",
+      "texto": "Con el equipo de Linkit en China y Ecuador identificamos quién fabrica realmente tu producto y revisamos sus documentos, para que compares proveedores con información completa antes de pagar."
+    },
+    "tema": "regulatorio",
+    "fuente": {
+      "medio": "Ámbito México y Milenio",
+      "url": "https://www.ambito.com/mexico/economia/mexico-cierra-la-puerta-al-acero-chino-economia-extiende-5-anos-cuotas-103-la-lamina-frio-n6353906"
+    }
   }
 ]
