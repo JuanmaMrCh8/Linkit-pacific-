@@ -4366,5 +4366,82 @@
       "medio": "Ámbito México y Milenio",
       "url": "https://www.ambito.com/mexico/economia/mexico-cierra-la-puerta-al-acero-chino-economia-extiende-5-anos-cuotas-103-la-lamina-frio-n6353906"
     }
+  },
+  {
+    "slug": "argentina-suspende-antidumping-licuadoras-china-que-revisar",
+    "titulo": "Argentina suspende el antidumping a licuadoras de China mientras lo revisa: qué probar antes de embarcar",
+    "tituloCorto": "Argentina: licuadoras de China",
+    "fecha": "2026-12-13",
+    "categoria": "Regulatorio",
+    "extracto": "Argentina dejó de aplicar los derechos antidumping a licuadoras, batidoras y procesadoras de mano de origen chino mientras revisa la medida. El alivio puede no durar, y la calidad del producto se sigue verificando antes del embarque.",
+    "descripcionSeo": "Argentina suspende el antidumping a licuadoras, batidoras y procesadoras de China mientras lo revisa. Qué probar y cómo planificar tu pedido.",
+    "tituloSeo": "Antidumping en Argentina: licuadoras de China",
+    "palabrasClave": [
+      "antidumping Argentina China",
+      "importar licuadoras de China",
+      "inspección preembarque",
+      "electrodomésticos chinos",
+      "Resolución 2124/2026"
+    ],
+    "imagen": {
+      "src": "https://images.unsplash.com/photo-1780511879762-156c25c75ac2?q=80&w=1600&auto=format&fit=crop",
+      "alt": "Vaso de licuadora con espinaca, pepino, yogur y semillas"
+    },
+    "imagen2": {
+      "src": "https://images.unsplash.com/photo-1769355104335-acef3aa4c9b6?q=80&w=1400&auto=format&fit=crop",
+      "alt": "Cajas de cartón y material de empaque en una bodega"
+    },
+    "cuerpo": [
+      "El Ministerio de Economía de Argentina abrió, con la Resolución 2124/2026, un examen de las medidas antidumping sobre licuadoras, batidoras de uso manual y procesadoras de uso manual originarias de China. Mientras dure ese procedimiento, los derechos no se aplican. La resolución es del 4 de diciembre, rige desde ese día y se publicó el 9 de diciembre.",
+      "Lo que deja de aplicarse son los valores FOB mínimos de exportación fijados en diciembre de 2024: US$26,08 por licuadora, US$21,07 por batidora de mano y US$23,60 por procesadora, según Primera Edición e Infobae. Los demás tributos y requisitos aduaneros siguen vigentes.",
+      "No es una eliminación definitiva. El examen puede terminar manteniendo, cambiando o quitando la medida. La Comisión Nacional de Comercio Exterior (CNCE) estimó un margen promedio de posible recurrencia del dumping de 258,65%, una cifra preliminar que no es una determinación definitiva.",
+      "Para un importador, la suspensión cambia el cálculo del costo, pero no lo que puede fallar en la fábrica. Un motor que se recalienta o una jarra que filtra cuestan lo mismo con derecho o sin él."
+    ],
+    "guia": {
+      "titulo": "Tres cosas que hacer antes de aprovechar la suspensión",
+      "items": [
+        {
+          "titulo": "Costear con dos escenarios",
+          "texto": "Calcula tu pedido sin el derecho antidumping y también con una medida vigente. Si el negocio solo funciona en el primer escenario, revisa cantidad y fecha de embarque antes de pagar el anticipo."
+        },
+        {
+          "titulo": "Probar el producto",
+          "texto": "Define por escrito qué se revisa en la inspección: funcionamiento del motor, cuchillas, sellado de la jarra, botones, cable y enchufe. Confirma además qué requisitos de seguridad y etiquetado exige Argentina para tu modelo."
+        },
+        {
+          "titulo": "Inspeccionar antes de embarcar",
+          "texto": "Compara una muestra de la producción terminada con la muestra aprobada, incluidos empaque y accesorios, antes de autorizar el saldo y el embarque."
+        }
+      ]
+    },
+    "datos": [
+      {
+        "dato": "La Resolución 2124/2026 abre el examen y no mantiene vigente la aplicación de los derechos antidumping mientras dure. Rige desde el 4 de diciembre de 2026 y se publicó el 9 de diciembre.",
+        "fuente": "CIRA, texto de la Resolución 2124/2026"
+      },
+      {
+        "dato": "Valores FOB mínimos que dejan de aplicarse: licuadoras US$26,08, batidoras de mano US$21,07 y procesadoras US$23,60 por unidad.",
+        "fuente": "Primera Edición e Infobae (diciembre de 2026)"
+      },
+      {
+        "dato": "Margen de posible recurrencia del dumping estimado por la CNCE: 258,65% en promedio; no es una determinación definitiva.",
+        "fuente": "Primera Edición e Infobae (diciembre de 2026)"
+      },
+      {
+        "dato": "Posiciones arancelarias alcanzadas (NCM): 8509.40.10, 8509.40.20 y 8509.40.50.",
+        "fuente": "CIRA, texto de la Resolución 2124/2026"
+      }
+    ],
+    "impacto": "Si importas estos aparatos a Argentina, no des por permanente el ahorro: sigue el examen y planifica tus pedidos con margen. La medida aplica solo a Argentina y solo a esos productos; no es una rebaja general de aranceles. Las recomendaciones son de Linkit, no de las fuentes.",
+    "servicio": {
+      "nombre": "Inspección preembarque",
+      "ruta": "/inspecciones",
+      "texto": "Con el equipo de Linkit en China y Ecuador revisamos el producto antes del embarque contra tu muestra y tus especificaciones, para que decidas con un reporte antes de pagar el saldo."
+    },
+    "tema": "regulatorio",
+    "fuente": {
+      "medio": "Primera Edición e Infobae",
+      "url": "https://www.primeraedicion.com.ar/nota/101167712/electrodomesticos-chinos-suspension-antidumping-importaciones/"
+    }
   }
 ]
