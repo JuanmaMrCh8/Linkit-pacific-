@@ -4443,5 +4443,78 @@
       "medio": "Primera Edición e Infobae",
       "url": "https://www.primeraedicion.com.ar/nota/101167712/electrodomesticos-chinos-suspension-antidumping-importaciones/"
     }
+  },
+  {
+    "slug": "china-precios-fabrica-noviembre-cotizacion-material-vigencia",
+    "titulo": "Precios de fábrica en China suben 5,3% interanual: qué preguntar antes de aceptar una cotización",
+    "tituloCorto": "China: precios de fábrica y tu cotización",
+    "fecha": "2026-12-14",
+    "categoria": "Importación",
+    "extracto": "En noviembre, los precios al productor en China subieron 5,3% frente a un año antes, pero bajaron 0,3% frente a octubre. El promedio no dice cuánto debe costar tu producto: pide el detalle del material y la vigencia de la cotización.",
+    "descripcionSeo": "Precios de fábrica en China: +5,3% interanual y -0,3% en noviembre. Qué pedir a tu proveedor antes de aceptar o negociar una cotización.",
+    "tituloSeo": "Precios de fábrica en China: cómo cotizar",
+    "palabrasClave": [
+      "precios al productor China",
+      "cotización proveedor chino",
+      "negociar con fábrica en China",
+      "importar desde China",
+      "sourcing en China"
+    ],
+    "imagen": {
+      "src": "https://images.unsplash.com/photo-1717386255773-1e3037c81788?q=80&w=1600&auto=format&fit=crop",
+      "alt": "Línea automatizada de conformado de paneles metálicos en una fábrica"
+    },
+    "imagen2": {
+      "src": "https://images.unsplash.com/photo-1785900976288-31f0f42a7364?q=80&w=1400&auto=format&fit=crop",
+      "alt": "Sacos blancos de materia prima apilados sobre tarimas en una bodega"
+    },
+    "cuerpo": [
+      "El índice de precios al productor de China subió 5,3% interanual en noviembre de 2026, según la Oficina Nacional de Estadística, citada por Xinhua y China Daily. En octubre la subida había sido de 5,7%.",
+      "Frente a octubre, en cambio, el índice bajó 0,3%, después de haber subido 0,7% el mes anterior. La estadística oficial atribuyó la caída mensual principalmente al retroceso de los precios internacionales del petróleo y de los metales no ferrosos.",
+      "El promedio tampoco se mueve igual en todos los bienes: frente a un año antes, los medios de producción subieron 6,8% y los bienes de consumo bajaron 0,4%, de acuerdo con Xinhua.",
+      "Para quien compra en China, estas cifras sirven como referencia del momento, no como precio de un producto. Antes de aceptar una cotización, o un alza, conviene saber qué material la mueve y hasta cuándo se sostiene el precio."
+    ],
+    "guia": {
+      "titulo": "Tres preguntas antes de aceptar la cotización",
+      "items": [
+        {
+          "titulo": "¿Qué material pesa en el precio?",
+          "texto": "Pide que el proveedor separe el material principal, el proceso, el empaque y los accesorios, con la especificación de cada uno. Así puedes ver si un alza corresponde a tu producto o solo se apoya en el promedio."
+        },
+        {
+          "titulo": "¿Hasta cuándo vale?",
+          "texto": "Exige la fecha de vigencia por escrito, la cantidad mínima, la condición de entrega y qué pasa con el precio si el pago del anticipo o el embarque se retrasan."
+        },
+        {
+          "titulo": "¿Qué cambia si baja o sube?",
+          "texto": "Compara al menos dos cotizaciones con la misma especificación y fecha. Si negocias una rebaja, confirma que no venga acompañada de otro material, otro espesor u otro empaque."
+        }
+      ]
+    },
+    "datos": [
+      {
+        "dato": "Precios al productor en noviembre de 2026: +5,3% interanual, frente a +5,7% en octubre.",
+        "fuente": "Oficina Nacional de Estadística de China, citada por Xinhua y China Daily (9 de diciembre de 2026)"
+      },
+      {
+        "dato": "Variación mensual: -0,3% en noviembre, después de +0,7% en octubre.",
+        "fuente": "Oficina Nacional de Estadística de China, citada por Xinhua y China Daily (9 de diciembre de 2026)"
+      },
+      {
+        "dato": "Medios de producción: +6,8% interanual; bienes de consumo: -0,4% interanual.",
+        "fuente": "Xinhua (9 de diciembre de 2026)"
+      }
+    ],
+    "impacto": "No des por hecho que tu producto subió o bajó en la misma proporción que el índice: son promedios de la industria. Usa el dato para pedir explicaciones concretas y confirmar la vigencia antes de pagar el anticipo. Las recomendaciones son de Linkit, no de las fuentes.",
+    "servicio": {
+      "nombre": "Sourcing y negociación con fábrica",
+      "ruta": "/servicios/sourcing",
+      "texto": "Con el equipo de Linkit en China y Ecuador comparamos proveedores con la misma especificación y revisamos contigo las condiciones de la cotización antes de que pagues."
+    },
+    "tema": "importacion",
+    "fuente": {
+      "medio": "Xinhua y China Daily",
+      "url": "https://english.news.cn/20261209/5f2005baab704ef9b0da0dd79aa32d49/c.html"
+    }
   }
 ]
