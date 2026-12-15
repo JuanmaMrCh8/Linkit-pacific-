@@ -4516,5 +4516,73 @@
       "medio": "Xinhua y China Daily",
       "url": "https://english.news.cn/20261209/5f2005baab704ef9b0da0dd79aa32d49/c.html"
     }
+  },
+  {
+    "slug": "yuan-fuerte-diciembre-moneda-vigencia-cotizacion-proveedor",
+    "titulo": "El yuan sigue fuerte: en qué moneda está tu cotización y cuánto dura el precio",
+    "tituloCorto": "El yuan sigue fuerte: revisa tu cotización",
+    "fecha": "2026-12-15",
+    "categoria": "Importación",
+    "extracto": "El 10 de diciembre, la paridad central del yuan se fortaleció a 6,7053 por dólar. Antes de aceptar una cotización, conviene saber en qué moneda calcula su costo la fábrica y hasta cuándo sostiene el precio.",
+    "descripcionSeo": "Yuan a 6,7053 por dólar en la paridad central. Qué preguntar a tu proveedor en China sobre moneda, vigencia y ajuste cambiario antes de pagar.",
+    "tituloSeo": "Yuan fuerte: qué revisar en tu cotización",
+    "palabrasClave": [
+      "tipo de cambio yuan dólar",
+      "cotización proveedor chino",
+      "vigencia de cotización",
+      "importar desde China",
+      "agencia de compras en China"
+    ],
+    "imagen": {
+      "src": "https://images.unsplash.com/photo-1554209721-6dbb1575b852?q=80&w=1600&auto=format&fit=crop",
+      "alt": "Billetes de 100 yuanes chinos extendidos sobre una mesa"
+    },
+    "imagen2": {
+      "src": "https://images.unsplash.com/photo-1625225233840-695456021cde?q=80&w=1400&auto=format&fit=crop",
+      "alt": "Calculadora y bolígrafo junto a una hoja en blanco sobre un escritorio"
+    },
+    "cuerpo": [
+      "La paridad central del yuan se fortaleció levemente el 10 de diciembre de 2026, hasta 6,7053 yuanes por dólar, según Xinhua. Es la tasa de referencia oficial del día en China, no necesariamente la que un banco aplica a tu pago.",
+      "Frente a una canasta de monedas, el movimiento ya venía de antes. A inicios de diciembre, el índice CFETS llegó a 105,53, su nivel más alto desde abril de 2022, según un cálculo de Reuters publicado por Business Recorder. La agencia recogió además la lectura de observadores del mercado: el banco central de China estaría moderando el ritmo de apreciación. Nada de esto permite anticipar hacia dónde irá el tipo de cambio.",
+      "Para quien paga en dólares, la pregunta práctica es otra: en qué moneda calcula su costo la fábrica. Una cotización en dólares también puede haberse armado con un tipo de cambio de referencia, y el proveedor puede querer revisarla si el pago o el pedido se demoran."
+    ],
+    "guia": {
+      "titulo": "Tres preguntas antes de aceptar la cotización",
+      "items": [
+        {
+          "titulo": "¿En qué moneda está calculado tu precio?",
+          "texto": "Pregunta si la fábrica fija el precio en yuanes o en dólares y, si cotiza en dólares, qué tipo de cambio usó como referencia."
+        },
+        {
+          "titulo": "¿Hasta cuándo vale y cuándo cambia?",
+          "texto": "Pide por escrito la vigencia y la regla de ajuste cambiario: si existe, con qué fuente se mide, en qué fecha y si aplica al anticipo, al saldo o a ambos."
+        },
+        {
+          "titulo": "¿Estás comparando lo mismo?",
+          "texto": "No compares cotizaciones de fechas distintas como si fueran equivalentes. Pide que los proveedores actualicen su oferta con la misma especificación, cantidad y condición de entrega."
+        }
+      ]
+    },
+    "datos": [
+      {
+        "dato": "Paridad central del 10 de diciembre de 2026: 6,7053 yuanes por dólar.",
+        "fuente": "Xinhua (10 de diciembre de 2026)"
+      },
+      {
+        "dato": "Índice CFETS del yuan frente a una canasta de monedas: 105,53, el más alto desde abril de 2022.",
+        "fuente": "Cálculo de Reuters, publicado por Business Recorder (2 de diciembre de 2026)"
+      }
+    ],
+    "impacto": "Un precio sin moneda de referencia, vigencia ni regla de ajuste puede renegociarse entre el anticipo y el saldo. Déjalo escrito antes de pagar. Las recomendaciones son de Linkit, no de las fuentes.",
+    "servicio": {
+      "nombre": "Agencia de compras en China",
+      "ruta": "/servicios/compras",
+      "texto": "Con el equipo de Linkit en China y Ecuador revisamos contigo la moneda, la vigencia y las condiciones de pago de cada cotización antes de que envíes dinero."
+    },
+    "tema": "importacion",
+    "fuente": {
+      "medio": "Xinhua y Business Recorder (Reuters)",
+      "url": "https://english.news.cn/20261210/cd520c8f86f4420a82f5a4c2e07c34f2/c.html"
+    }
   }
 ]
