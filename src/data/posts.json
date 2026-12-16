@@ -4584,5 +4584,82 @@
       "medio": "Xinhua y Business Recorder (Reuters)",
       "url": "https://english.news.cn/20261210/cd520c8f86f4420a82f5a4c2e07c34f2/c.html"
     }
+  },
+  {
+    "slug": "banano-ecuador-china-17-por-ciento-cajas-calidad-contenedor",
+    "titulo": "Banano ecuatoriano a China: 17,65% más cajas y la misma exigencia en cada contenedor",
+    "tituloCorto": "Banano a China: crecer sin descuidar",
+    "fecha": "2026-12-16",
+    "categoria": "Exportación",
+    "extracto": "Entre enero y octubre de 2026, Ecuador envió 14,53 millones de cajas de banano a China, un 17,65% más. Con más volumen y costos al alza, conviene revisar fruta, caja y documentos antes de cerrar cada contenedor.",
+    "descripcionSeo": "Banano de Ecuador a China: +17,65% en cajas de enero a octubre de 2026. Qué revisar en fruta, cartón y documentos antes de cerrar el contenedor.",
+    "tituloSeo": "Banano a China: qué revisar en cada contenedor",
+    "palabrasClave": [
+      "exportar banano a China",
+      "banano ecuatoriano",
+      "control de calidad de banano",
+      "arancel del banano en China",
+      "cajas de cartón para banano"
+    ],
+    "imagen": {
+      "src": "https://images.unsplash.com/photo-1775315908290-61e114ee5de5?q=80&w=1600&auto=format&fit=crop",
+      "alt": "Cajas de banano orgánico apiladas junto a una cerca"
+    },
+    "imagen2": {
+      "src": "https://images.unsplash.com/photo-1653481006620-dbb70963c713?q=80&w=1400&auto=format&fit=crop",
+      "alt": "Racimo de bananos verdes colgando de la planta"
+    },
+    "cuerpo": [
+      "Entre enero y octubre de 2026, Ecuador envió a China 14,53 millones de cajas de banano, un 17,65% más, según datos de Acorbanec publicados por El Universo. El total exportado a todos los destinos llegó a 348,8 millones de cajas, con un alza del 11%.",
+      "La nota vincula el avance de China, entre otros factores, con la menor producción bananera de Filipinas, Camboya, Vietnam y la propia China por motivos climáticos y fitosanitarios. También menciona el acuerdo comercial con Ecuador: el arancel del banano en China es del 7% en 2026, frente al 10% inicial.",
+      "Crecer tiene su costo. Acorbanec señala que las cajas de cartón pasaron de cerca de US$1,30 a entre US$2 y US$2,20, según los aumentos anunciados por las cartoneras, y que también subieron los fletes y el petróleo. La nota advierte además sobre las lluvias asociadas a El Niño y las amenazas fitosanitarias.",
+      "Una consideración de Linkit, no de la fuente: cuando los costos presionan, es tentador ajustar en la caja o revisar con menos detalle. Cualquier cambio de material o de proveedor de cartón debería probarse y acordarse con el comprador antes de aplicarlo, porque un reclamo en destino deja poco margen para corregir."
+    ],
+    "guia": {
+      "titulo": "Tres revisiones antes de cerrar el contenedor",
+      "items": [
+        {
+          "titulo": "La fruta, con criterios por escrito",
+          "texto": "Acuerda con el comprador calibre, grado de madurez, defectos tolerados y temperatura, y registra la revisión con fotos por lote."
+        },
+        {
+          "titulo": "La caja, sin cambios sorpresa",
+          "texto": "Si cambias de cartón o de proveedor, confirma que mantenga medidas, resistencia, ventilación y etiquetado, y avisa al comprador antes de embarcar."
+        },
+        {
+          "titulo": "Los documentos, iguales a la carga",
+          "texto": "Verifica que el registro de la finca y la empacadora ante China esté vigente y que certificados, marcas y número de cajas coincidan con lo que va en el contenedor."
+        }
+      ]
+    },
+    "datos": [
+      {
+        "dato": "Banano ecuatoriano a China, enero–octubre de 2026: 14,53 millones de cajas, +17,65%.",
+        "fuente": "El Universo, con datos de Acorbanec (4 de diciembre de 2026)"
+      },
+      {
+        "dato": "Exportaciones totales de banano de Ecuador, enero–octubre de 2026: 348,8 millones de cajas, +11%.",
+        "fuente": "El Universo, con datos de AEBE y Acorbanec"
+      },
+      {
+        "dato": "Arancel del banano en China: 7% en 2026, frente al 10% inicial.",
+        "fuente": "El Universo (4 de diciembre de 2026)"
+      },
+      {
+        "dato": "Precio de la caja de cartón: de cerca de US$1,30 a entre US$2 y US$2,20.",
+        "fuente": "Acorbanec, citado por El Universo"
+      }
+    ],
+    "impacto": "Si exportas banano a China, el volumen adicional solo suma si la fruta llega conforme: fija criterios, controla cualquier cambio de empaque y documenta cada contenedor. Las recomendaciones son de Linkit, no de la fuente.",
+    "servicio": {
+      "nombre": "Growth Partner: entrada a China para marcas de Latinoamérica",
+      "ruta": "/servicios/entrada-china",
+      "texto": "Te ayudamos a ordenar los requisitos de China para tu producto y a planificar el control de calidad y la logística de exportación, con equipo en nuestras oficinas de China y Ecuador. Linkit no garantiza habilitaciones, plazos ni ventas."
+    },
+    "tema": "exportacion",
+    "fuente": {
+      "medio": "El Universo",
+      "url": "https://www.eluniverso.com/economia/produccion/exportaciones-record-banano-ecuador-al-cierre-de-2026-nota/"
+    }
   }
 ]
