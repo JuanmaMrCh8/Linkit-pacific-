@@ -4661,5 +4661,82 @@
       "medio": "El Universo",
       "url": "https://www.eluniverso.com/economia/produccion/exportaciones-record-banano-ecuador-al-cierre-de-2026-nota/"
     }
+  },
+  {
+    "slug": "china-importaciones-noviembre-2026-total-no-es-tu-producto",
+    "titulo": "China importó 41,8% más en noviembre, pero no todo producto subió",
+    "tituloCorto": "China: el total no es tu producto",
+    "fecha": "2026-12-17",
+    "categoria": "Exportación",
+    "extracto": "Las importaciones totales de China crecieron 41,8% en noviembre, pero la soja cayó 24,8% en volumen. Antes de ofrecer, conviene mirar su partida, su país y los requisitos que le aplican.",
+    "descripcionSeo": "China importó 41,8% más en noviembre de 2026, pero la soja bajó 24,8% en volumen. Qué validar de su producto antes de ofrecer a compradores chinos.",
+    "tituloSeo": "China importó 41,8% más: ¿y su producto?",
+    "palabrasClave": [
+      "exportar a China",
+      "importaciones de China 2026",
+      "inteligencia de mercado China",
+      "vender productos latinoamericanos en China",
+      "partida arancelaria China"
+    ],
+    "imagen": {
+      "src": "https://images.unsplash.com/photo-1724770388461-58567b88f395?q=80&w=1600&auto=format&fit=crop",
+      "alt": "Buque de carga a granel sobre el agua"
+    },
+    "imagen2": {
+      "src": "https://images.unsplash.com/photo-1728931339517-9a3052f06fa9?q=80&w=1400&auto=format&fit=crop",
+      "alt": "Primer plano de granos de soja sobre papel artesanal"
+    },
+    "cuerpo": [
+      "En noviembre de 2026, las importaciones de China crecieron 41,8% interanual, hasta US$312.190 millones, según cifras de la aduana china difundidas por la prensa. La agencia AP señala que fue el crecimiento más rápido en más de cinco años.",
+      "Un total tan alto no significa que la demanda haya subido para todos. Un economista de Capital Economics, citado por AP, considera que el salto reflejó sobre todo precios de importación más altos, más que una demanda interna claramente más fuerte.",
+      "El detalle por producto lo confirma: en volumen, las compras de soja fueron de 6,1 millones de toneladas, un 24,8% menos que un año antes, y las de mineral de hierro, de 109,8 millones de toneladas, un 0,7% menos. Ambos son productos relevantes para exportadores de la región.",
+      "Las cifras son totales de China: no miden sus compras a un país concreto ni la demanda de un producto específico. Una consideración de Linkit, no de las fuentes: antes de comprometer producción o viajar a buscar compradores, revise los datos de su propia partida."
+    ],
+    "guia": {
+      "titulo": "Tres cosas que validar antes de ofrecer",
+      "items": [
+        {
+          "titulo": "Su partida, no el total",
+          "texto": "Identifique el código arancelario de su producto y compare volumen y valor importados en varios meses, no en uno solo."
+        },
+        {
+          "titulo": "Su país como origen",
+          "texto": "Revise cuánto compra China a su país y a sus competidores, y qué arancel aplica a cada origen."
+        },
+        {
+          "titulo": "El acceso al mercado",
+          "texto": "Confirme si su producto puede ingresar, qué registros, certificados y etiquetado exige, y quién sería el comprador antes de cotizar."
+        }
+      ]
+    },
+    "datos": [
+      {
+        "dato": "Importaciones de China, noviembre de 2026: +41,8% interanual, US$312.190 millones.",
+        "fuente": "Aduana de China, vía Startup Fortune y AP (8 de diciembre de 2026)"
+      },
+      {
+        "dato": "El alza reflejó sobre todo precios de importación más altos, según Capital Economics.",
+        "fuente": "AP, en The Atlanta Journal-Constitution"
+      },
+      {
+        "dato": "Soja, noviembre de 2026: 6,1 millones de toneladas, -24,8% interanual.",
+        "fuente": "Aduana de China, vía UkrAgroConsult"
+      },
+      {
+        "dato": "Mineral de hierro, noviembre de 2026: 109,8 millones de toneladas, -0,7% interanual.",
+        "fuente": "China Global South Project (7 de diciembre de 2026)"
+      }
+    ],
+    "impacto": "Si exporta desde Latinoamérica, una cifra récord o un titular de crecimiento no bastan para decidir: valide la demanda de su producto, desde su país y con los requisitos vigentes. Las recomendaciones son de Linkit, no de las fuentes.",
+    "servicio": {
+      "nombre": "Growth Partner: entrada a China para marcas de Latinoamérica",
+      "ruta": "/servicios/entrada-china",
+      "texto": "Te ayudamos a revisar el mercado de tu producto en China y a ordenar sus requisitos antes de ofrecerlo, con equipo en nuestras oficinas de China y Ecuador. Linkit no garantiza habilitaciones, plazos ni ventas."
+    },
+    "tema": "exportacion",
+    "fuente": {
+      "medio": "AP (The Atlanta Journal-Constitution)",
+      "url": "https://www.ajc.com/news/2026/12/chinas-trade-surplus-is-on-track-for-a-record-year-as-november-exports-soar/"
+    }
   }
 ]
