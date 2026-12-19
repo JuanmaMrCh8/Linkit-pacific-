@@ -4738,5 +4738,78 @@
       "medio": "AP (The Atlanta Journal-Constitution)",
       "url": "https://www.ajc.com/news/2026/12/chinas-trade-surplus-is-on-track-for-a-record-year-as-november-exports-soar/"
     }
+  },
+  {
+    "slug": "mexico-couriers-sistema-riesgo-rastreo-envios-importar-china",
+    "titulo": "México exige a los couriers un sistema de riesgo que rastree cada envío",
+    "tituloCorto": "México: cada envío por courier, trazado",
+    "fecha": "2026-12-19",
+    "categoria": "Regulatorio",
+    "extracto": "La Cuarta Resolución de Modificaciones a las RGCE 2026 pide a las empresas de paquetería un sistema que muestre la trazabilidad de cada envío. Qué datos entran y qué conviene documentar desde China.",
+    "descripcionSeo": "México exige a los couriers del procedimiento simplificado un sistema de riesgo con trazabilidad de cada envío. Qué documentar en China antes de enviar.",
+    "tituloSeo": "México: couriers deberán rastrear cada envío",
+    "palabrasClave": [
+      "importar de China a México",
+      "courier México aduana",
+      "procedimiento simplificado RGCE 2026",
+      "mensajería y paquetería aduana",
+      "documentación de importación desde China"
+    ],
+    "imagen": {
+      "src": "https://images.unsplash.com/photo-1701328778019-e95dedbf5346?q=80&w=1600&auto=format&fit=crop",
+      "alt": "Paquetes avanzando por una cinta transportadora en un centro de clasificación"
+    },
+    "imagen2": {
+      "src": "https://images.unsplash.com/photo-1672552226199-69fbb8ae2bd1?q=80&w=1400&auto=format&fit=crop",
+      "alt": "Cajas de cartón ordenadas en estantes metálicos de un almacén"
+    },
+    "cuerpo": [
+      "La Cuarta Resolución de Modificaciones a las Reglas Generales de Comercio Exterior para 2026, publicada en el Diario Oficial de la Federación el 7 de diciembre, incluye una Segunda Modificación al Anexo 2. El cambio ajusta la ficha de trámite 78/LA, la autorización de las empresas de mensajería y paquetería que pueden operar con el procedimiento simplificado.",
+      "Según el texto, estas empresas deben describir un sistema de análisis de riesgo que muestre la trazabilidad de las mercancías desde el extranjero hasta la entrega al destinatario. El sistema debe permitir identificar el país de origen, si el paquete trae una descripción de la mercancía o una genérica, y si la información del proveedor sirve para clasificarla correctamente.",
+      "También debe identificar cuántas operaciones, y de qué descripción, cantidad y valor, recibió un mismo destinatario o un mismo domicilio en un mes calendario, además de la aduana de ingreso y los datos del destinatario. La resolución entra en vigor el día siguiente a su publicación; el texto consultado no dice qué debe hacer la empresa o la autoridad cuando detecta varias operaciones al mismo domicilio.",
+      "Una consideración de Linkit, no de las fuentes: quien compra en China por paquetería y repite pedidos deja un rastro más fácil de comparar mes a mes. Conviene que lo declarado coincida con lo que hay en la caja."
+    ],
+    "guia": {
+      "titulo": "Tres cosas que cuidar si envía por paquetería",
+      "items": [
+        {
+          "titulo": "Descripción clara de la mercancía",
+          "texto": "Pida a su proveedor una descripción específica del producto en la factura y en la guía, no una genérica."
+        },
+        {
+          "titulo": "Información para clasificar",
+          "texto": "Reúna datos del producto (material, uso, modelo) que permitan a su agente aduanal clasificarlo y saber si tiene regulaciones no arancelarias."
+        },
+        {
+          "titulo": "Valor y cantidades coherentes",
+          "texto": "Verifique que el valor declarado y las piezas coincidan con lo que realmente se envía, y lleve registro de sus envíos mensuales."
+        }
+      ]
+    },
+    "datos": [
+      {
+        "dato": "La Cuarta Resolución de Modificaciones a las RGCE 2026 se publicó en el DOF el 7 de diciembre de 2026 y entra en vigor al día siguiente.",
+        "fuente": "IDC Online (8 de diciembre de 2026)"
+      },
+      {
+        "dato": "El cambio ajusta la ficha 78/LA, autorización y prórroga de empresas de mensajería y paquetería del procedimiento simplificado.",
+        "fuente": "IDC Online y texto de la resolución en el SIDOF"
+      },
+      {
+        "dato": "El sistema de análisis de riesgo debe mostrar la trazabilidad desde el extranjero hasta la entrega e identificar origen, descripción, clasificación, operaciones por destinatario y por domicilio en un mes calendario, aduana de ingreso y datos del destinatario.",
+        "fuente": "Texto de la resolución, Secretaría de Gobernación (SIDOF)"
+      }
+    ],
+    "impacto": "Si importa a México por paquetería, no dé por sentado que un envío pequeño pasa sin registro: cuide la descripción, la clasificación y el valor declarados. La norma se dirige a las empresas de mensajería y paquetería; consulte a su agente aduanal cómo le aplica. Las recomendaciones son de Linkit, no de las fuentes.",
+    "servicio": {
+      "nombre": "Inspección preembarque",
+      "ruta": "/inspecciones",
+      "texto": "Con el equipo de Linkit en China y Ecuador revisamos el producto antes del embarque contra tu muestra y tus especificaciones, para que lo declarado coincida con lo que va en la caja. Linkit no garantiza despachos ni plazos."
+    },
+    "tema": "regulatorio",
+    "fuente": {
+      "medio": "IDC Online y SIDOF (Secretaría de Gobernación)",
+      "url": "https://idconline.mx/comercio-exterior/2026/12/08/rgce-2026-cuarta-reforma-modifica-el-anexo-2"
+    }
   }
 ]
