@@ -4811,5 +4811,82 @@
       "medio": "IDC Online y SIDOF (Secretaría de Gobernación)",
       "url": "https://idconline.mx/comercio-exterior/2026/12/08/rgce-2026-cuarta-reforma-modifica-el-anexo-2"
     }
+  },
+  {
+    "slug": "ecuador-arancel-china-1-enero-2027-autos-textiles-fecha-de-llegada",
+    "titulo": "Ecuador baja otra vez el arancel a productos de China el 1 de enero: qué cambia para autos y textiles",
+    "tituloCorto": "Ecuador: nueva rebaja de aranceles a China en 2027",
+    "fecha": "2026-12-20",
+    "categoria": "Importación",
+    "extracto": "Con el acuerdo comercial Ecuador-China en vigor desde mayo de 2024, el 1 de enero de 2027 llega otra rebaja: el arancel promedio de los autos pasa de 25,6% a 23,6% y los hilados reciben su primer recorte. Qué conviene revisar antes de importar.",
+    "descripcionSeo": "Ecuador aplica el 1 de enero de 2027 una nueva rebaja de aranceles a productos de China: autos de 25,6% a 23,6% y primer recorte a hilados. Qué revisar.",
+    "tituloSeo": "Ecuador: rebaja de aranceles a China desde 2027",
+    "palabrasClave": [
+      "arancel Ecuador China 2027",
+      "acuerdo comercial Ecuador China",
+      "importar autos de China a Ecuador",
+      "importar textiles de China a Ecuador",
+      "partida arancelaria Ecuador"
+    ],
+    "imagen": {
+      "src": "https://images.unsplash.com/photo-1774929103756-a46897cda71b?q=80&w=1600&auto=format&fit=crop",
+      "alt": "Vehículos blancos estacionados junto a buques de carga en un puerto"
+    },
+    "imagen2": {
+      "src": "https://images.unsplash.com/photo-1758270804188-8ca0b6d254bc?q=80&w=1400&auto=format&fit=crop",
+      "alt": "Telares industriales con un gran carrete de hilo blanco en una fábrica textil"
+    },
+    "cuerpo": [
+      "El acuerdo comercial entre Ecuador y China está en vigor desde mayo de 2024 y las rebajas arancelarias se aplican por etapas: las reducciones anuales comenzaron en 2025 y 2027 será el cuarto año, según Primicias. El 1 de enero de 2027 entra la siguiente.",
+      "En vehículos, el Observatorio Bilateral Ecuador-China, de la Cámara de Comercio Ecuatoriano China, calcula que el arancel promedio de los carros baja de 25,6% a 23,6% desde esa fecha. En los compactos de hasta 1.500 cc la tarifa pasa de 32% a 29,3% y llegará a 0% en 2038. Los plazos de desgravación varían por tipo de vehículo, de 5 años hasta 20.",
+      "En textiles, Primicias informa que 2027 trae la primera rebaja para varios hilados y telas recubiertas: algunas subpartidas bajan de 15% a 13,8% y otras de 20% a 18,3%. Al mismo tiempo, 509 líneas de productos, sobre todo prendas terminadas como ropa, edredones y sábanas, quedaron fuera del acuerdo y no tienen beneficio arancelario.",
+      "Los datos son promedios y provienen de reportes periodísticos y de un observatorio gremial; las notas no citan el decreto ni el anexo oficial. Una consideración de Linkit, no de las fuentes: antes de fijar una fecha de embarque, conviene confirmar con su agente de aduana la partida exacta y qué fecha se toma como referencia para aplicar la tarifa."
+    ],
+    "guia": {
+      "titulo": "Tres cosas que revisar antes de embarcar",
+      "items": [
+        {
+          "titulo": "La partida exacta de su producto",
+          "texto": "El arancel depende de la subpartida, no de la categoría general. Pida a su proveedor la descripción técnica y verifique la partida en el arancel vigente con su agente de aduana."
+        },
+        {
+          "titulo": "La fecha que rige la tarifa",
+          "texto": "Si su embarque está cerca del 1 de enero, consulte a su agente de aduana qué fecha se toma como referencia. Las fuentes consultadas no lo detallan."
+        },
+        {
+          "titulo": "El certificado de origen",
+          "texto": "El beneficio del acuerdo aplica a mercancía originaria de China. Solicite al proveedor el certificado de origen y revise que sus datos coincidan con la factura y el producto embarcado."
+        }
+      ]
+    },
+    "datos": [
+      {
+        "dato": "El acuerdo comercial Ecuador-China está en vigor desde mayo de 2024; las reducciones anuales comenzaron en 2025 y 2027 es el cuarto año de reducción.",
+        "fuente": "Primicias (22 de noviembre de 2026)"
+      },
+      {
+        "dato": "Arancel promedio de los carros: de 25,6% a 23,6% desde el 1 de enero de 2027. Compactos de hasta 1.500 cc: de 32% a 29,3%, con llegada a 0% en 2038.",
+        "fuente": "Observatorio Bilateral Ecuador-China (Cámara de Comercio Ecuatoriano China), citado por Primicias (22 de noviembre de 2026)"
+      },
+      {
+        "dato": "Arancel promedio general sobre las importaciones que aún pagan arancel: de 19,7% en 2026 a 18,1% en 2027.",
+        "fuente": "Primicias (22 de noviembre de 2026)"
+      },
+      {
+        "dato": "Textiles: 509 líneas de productos quedaron excluidas del acuerdo; algunas subpartidas de hilados y telas recubiertas bajan de 15% a 13,8% y otras de 20% a 18,3% desde 2027.",
+        "fuente": "Primicias (24 de noviembre de 2026)"
+      }
+    ],
+    "impacto": "Si importa vehículos, hilados o telas recubiertas desde China, la rebaja de enero puede cambiar su costo de aterrizaje, pero no la dé por sentada: son promedios y dependen de la partida. Los productos excluidos, como la ropa terminada, no tienen beneficio. Confirme partida, fecha de referencia y origen con su agente de aduana. Las recomendaciones son de Linkit, no de las fuentes.",
+    "servicio": {
+      "nombre": "Logística y planificación de embarques",
+      "ruta": "/servicios/logistica",
+      "texto": "Con el equipo de Linkit en China y Ecuador te ayudamos a planificar la salida y la llegada de tu carga y a reunir los documentos de origen que pide tu agente de aduana. Linkit no garantiza despachos ni plazos."
+    },
+    "tema": "importacion",
+    "fuente": {
+      "medio": "Primicias",
+      "url": "https://www.primicias.ec/economia/china-aranceles-productos-importados-carros-acuerdo-comercial-tlc-137564/"
+    }
   }
 ]
