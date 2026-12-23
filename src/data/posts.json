@@ -5046,5 +5046,82 @@
       "medio": "Caixin Global y ESS News",
       "url": "https://www.caixinglobal.com/2026-01-10/china-to-eliminate-export-tax-rebates-for-solar-and-batteries-by-2027-102402312.html"
     }
+  },
+  {
+    "slug": "brasil-china-7-plantas-carne-habilitadas-auditoria-preparacion",
+    "titulo": "Brasil suma 7 plantas habilitadas por China para exportar carne: qué revisó la auditoría y cómo preparar su planta",
+    "tituloCorto": "Brasil: 7 plantas más habilitadas por China para carne",
+    "fecha": "2026-12-23",
+    "categoria": "Exportación",
+    "extracto": "La aduana china habilitó a 7 plantas brasileñas más (3 de vacuno, 3 de aves y 1 de cerdo), con lo que son 11 desde las auditorías remotas de septiembre. Si quiere exportar carne a China, la habilitación de planta es el primer filtro.",
+    "descripcionSeo": "China habilitó a 7 plantas brasileñas más para exportar carne y suman 11 desde septiembre. Qué enseña el caso a quien quiere entrar al mercado chino.",
+    "tituloSeo": "China habilita 7 plantas de carne de Brasil",
+    "palabrasClave": [
+      "exportar carne a China",
+      "habilitación de plantas GACC",
+      "auditoría remota planta China",
+      "registro GACC frigorífico",
+      "exportar a China desde Latinoamérica"
+    ],
+    "imagen": {
+      "src": "https://images.unsplash.com/photo-1622023066490-dcee34454a76?q=80&w=1600&auto=format&fit=crop",
+      "alt": "Trabajadores procesando carne en una planta de alimentos"
+    },
+    "imagen2": {
+      "src": "https://images.unsplash.com/photo-1664985419156-9d35a330d28c?q=80&w=1400&auto=format&fit=crop",
+      "alt": "Manada de ganado vacuno en un campo"
+    },
+    "cuerpo": [
+      "Según Agência Gov (12 de diciembre de 2026) y Prensa Mercosur (13 de diciembre de 2026), la Administración General de Aduanas de China (GACC) anunció el viernes 11 de diciembre la habilitación de siete establecimientos brasileños para exportar carne a China: tres de vacuno, tres de aves y uno de cerdo, ubicados en cinco estados. Con ellos, el total llega a 11 plantas habilitadas desde las auditorías remotas de septiembre.",
+      "Las fuentes explican el recorrido. Las auditorías sanitarias remotas del gobierno chino se hicieron del 17 al 23 de septiembre de 2026 y alcanzaron a 17 unidades. Tras esas visitas, cuatro plantas (dos de vacuno y dos de aves) recibieron una primera habilitación. Las demás cumplieron requisitos complementarios mediante planes de acción preparados con el Ministerio de Agricultura de Brasil (Mapa), y de ahí salieron las siete nuevas.",
+      "El contexto comercial explica el interés: entre enero y noviembre de 2026, China compró el 31,2% de las exportaciones del agro brasileño, equivalentes a US$51.400 millones según el Mapa. Ese dato corresponde al agro en su conjunto, no solo a la carne. Las fuentes no nombran los cinco estados ni las plantas, y la cifra de 11 es la que informa Brasil, así que conviene contrastarla con el listado oficial del GACC.",
+      "Una consideración de Linkit, no de las fuentes: el caso muestra que la habilitación depende de la planta, no solo del producto. Quien quiera exportar carne a China debe asumir que una auditoría puede ser remota y que los hallazgos se corrigen con un plan de acción documentado. Prepararse antes, con la planta ordenada y los registros al día, es lo que evita perder semanas cuando llegue el momento de ser evaluado."
+    ],
+    "guia": {
+      "titulo": "Tres cosas que revisar antes de pedir la habilitación de una planta",
+      "items": [
+        {
+          "titulo": "Confirme qué exige el mercado para su producto",
+          "texto": "Los requisitos de entrada cambian según el tipo de carne. Antes de invertir, verifique con la autoridad sanitaria de su país y con el GACC qué debe cumplir su categoría de producto y si su planta ya figura en algún listado."
+        },
+        {
+          "titulo": "Prepare la planta como si la auditaran a distancia",
+          "texto": "Una auditoría remota se apoya en documentos, registros e imágenes. Ordene procedimientos, controles sanitarios y trazabilidad para poder mostrarlos con claridad, y deje un responsable que pueda responder en el momento."
+        },
+        {
+          "titulo": "Tenga listo un plan de acción por escrito",
+          "texto": "En el caso de Brasil, varias plantas cumplieron requisitos complementarios mediante planes de acción. Documente de antemano los puntos débiles que encuentre y cómo los corregirá, con fechas y responsables."
+        }
+      ]
+    },
+    "datos": [
+      {
+        "dato": "El 11 de diciembre de 2026 el GACC habilitó a 7 establecimientos brasileños: 3 de vacuno, 3 de aves y 1 de cerdo, en 5 estados.",
+        "fuente": "Agência Gov (12 de diciembre de 2026) y Prensa Mercosur (13 de diciembre de 2026)"
+      },
+      {
+        "dato": "Con las 7 plantas nuevas suman 11 habilitadas desde las auditorías remotas de septiembre; las primeras 4 (2 de vacuno y 2 de aves) se habían habilitado antes.",
+        "fuente": "Agência Gov y Prensa Mercosur. Cifra informada desde Brasil; conviene confirmarla con el listado del GACC."
+      },
+      {
+        "dato": "Las auditorías sanitarias remotas del gobierno chino se realizaron del 17 al 23 de septiembre de 2026 y alcanzaron a 17 unidades.",
+        "fuente": "Agência Gov (12 de diciembre de 2026)"
+      },
+      {
+        "dato": "Entre enero y noviembre de 2026 China compró US$51.400 millones del agro brasileño, el 31,2% de sus exportaciones agropecuarias. Es el total del agro, no solo carne.",
+        "fuente": "Prensa Mercosur (13 de diciembre de 2026), con datos del Mapa"
+      }
+    ],
+    "impacto": "Si quiere exportar carne a China, la habilitación de su planta es el primer filtro y puede requerir auditoría y plan de acción. Prepare registros y procedimientos antes de que le toque ser evaluado. Las recomendaciones son de Linkit, no de las fuentes, y Linkit no garantiza habilitaciones.",
+    "servicio": {
+      "nombre": "Growth Partner: entrada a China para marcas de Latinoamérica",
+      "ruta": "/servicios/entrada-china",
+      "texto": "Te ayudamos a revisar el mercado de tu producto en China y a ordenar sus requisitos antes de ofrecerlo, con equipo en nuestras oficinas de China y Ecuador. Linkit no garantiza habilitaciones, plazos ni ventas."
+    },
+    "tema": "exportacion",
+    "fuente": {
+      "medio": "Agência Gov y Prensa Mercosur",
+      "url": "https://agenciagov.ebc.com.br/noticias/202612/china-habilita-mais-sete-estabelecimentos-brasileiros-para-exportacao-de-carnes"
+    }
   }
 ]
