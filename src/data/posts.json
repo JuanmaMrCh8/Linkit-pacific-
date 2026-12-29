@@ -5123,5 +5123,82 @@
       "medio": "Agência Gov y Prensa Mercosur",
       "url": "https://agenciagov.ebc.com.br/noticias/202612/china-habilita-mais-sete-estabelecimentos-brasileiros-para-exportacao-de-carnes"
     }
+  },
+  {
+    "slug": "mexico-ley-aduanera-2027-embargo-subvaluacion-sin-umbral-50",
+    "titulo": "México elimina el umbral del 50% para embargar por subvaluación desde el 1 de enero: cómo respaldar el valor de tu factura",
+    "tituloCorto": "México: embargo por subvaluación sin umbral del 50% en 2027",
+    "fecha": "2026-12-29",
+    "categoria": "Regulatorio",
+    "extracto": "Desde el 1 de enero de 2027, la aduana mexicana podrá embargar mercancía por subvaluación sin exigir una diferencia mínima del 50%. Qué cambia, qué falta por definir y cómo respaldar el valor de tu factura antes de embarcar.",
+    "descripcionSeo": "México elimina el umbral del 50% para el embargo por subvaluación desde el 1 de enero de 2027. Qué cambia y cómo respaldar el valor de tu factura.",
+    "tituloSeo": "México: embargo por subvaluación sin umbral en 2027",
+    "palabrasClave": [
+      "reforma Ley Aduanera México 2027",
+      "embargo precautorio subvaluación",
+      "importar de China a México",
+      "valor en aduana México",
+      "documentos para importar a México"
+    ],
+    "imagen": {
+      "src": "https://images.unsplash.com/photo-1494412685616-a5d310fbb07d?q=80&w=1600&auto=format&fit=crop",
+      "alt": "Vista aérea de contenedores de colores apilados en un puerto industrial"
+    },
+    "imagen2": {
+      "src": "https://images.unsplash.com/photo-1590496794008-383c8070b257?q=80&w=1400&auto=format&fit=crop",
+      "alt": "Contenedores de carga en un puerto industrial"
+    },
+    "cuerpo": [
+      "Según NAUTA Global Trade (26 de octubre de 2026) y CJ Aduanero, el 23 de octubre de 2026 el Diario Oficial de la Federación publicó el decreto que reforma la Ley Aduanera de México contra la subvaluación, con vigencia desde el 1 de enero de 2027. Hasta el 31 de diciembre de 2026 sigue aplicando la regla actual: la aduana solo puede embargar de forma precautoria si el valor declarado es 50% o más inferior al de mercancías idénticas o similares.",
+      "Con la reforma, el artículo 151, fracción VII, deja de exigir esa diferencia mínima y desaparece la excepción para quien había otorgado una garantía. A qué mercancías se aplicará sin umbral y con qué porcentajes lo definirán reglas de la autoridad que debían publicarse a más tardar el 31 de diciembre de 2026. Transporte.mx señalaba en diciembre que esas reglas aún no eran públicas, así que conviene revisar el Diario Oficial antes de embarcar.",
+      "Hay un cambio que no depende de esas reglas. Según NAUTA, si el valor declarado es inferior al de mercancías idénticas o similares, la autoridad deberá iniciar facultades de comprobación sea cual sea la diferencia, de modo que la carga puede ser revisada aunque no se embargue. Si hay embargo, el artículo 154 da 10 días hábiles para pedir su sustitución: con una diferencia menor al 20% basta un depósito en efectivo o en cuenta aduanera de garantía; con 20% o más, solo en efectivo.",
+      "El 20% no es un margen de seguridad ni reemplaza al 50%. Según Freightspot, el titular de la ANAM explicó que sirve para definir cómo se sustituye el embargo, no cuándo hay subvaluación. Las fuentes también coinciden en que el valor en aduana se sigue determinando con las mismas reglas y en que un precio bajo, por sí solo, no es subvaluación. Una consideración de Linkit, no de las fuentes: como la diferencia ahora se discute con la mercancía retenida, conviene tener el respaldo del valor listo antes del embarque."
+    ],
+    "guia": {
+      "titulo": "Tres cosas que revisar antes de embarcar a México desde China",
+      "items": [
+        {
+          "titulo": "Describa la mercancía con precisión",
+          "texto": "La comparación solo vale contra mercancía idéntica o similar. Detalle marca, modelo, especificaciones técnicas y composición en la factura y confirme con su agente aduanal cómo declararlo en el pedimento, para que no se compare con productos distintos."
+        },
+        {
+          "titulo": "Arme el expediente de valor de cada operación",
+          "texto": "Reúna contrato u orden de compra, factura con el desglose de descuentos, comprobantes de pago y soporte de fletes y seguros. Montos, monedas y fechas deben coincidir en todos los documentos."
+        },
+        {
+          "titulo": "Acuerde con el proveedor cómo responderá",
+          "texto": "Verifique que el contrato refleje el precio real y las condiciones de los descuentos, y que el proveedor se comprometa a entregar información si la autoridad la pide. El plazo para sustituir un embargo es de 10 días hábiles, así que defina de antemano quién responde."
+        }
+      ]
+    },
+    "datos": [
+      {
+        "dato": "El 23 de octubre de 2026 se publicó en el Diario Oficial de la Federación el decreto que reforma los artículos 144, 151, 153, 154, 177 y 185 de la Ley Aduanera; entra en vigor el 1 de enero de 2027.",
+        "fuente": "CJ Aduanero y NAUTA Global Trade (26 de octubre de 2026)"
+      },
+      {
+        "dato": "Hasta el 31 de diciembre de 2026 el embargo por valor exige una diferencia de 50% o más; la reforma elimina ese umbral en el artículo 151, fracción VII. Las reglas que definirán mercancías y porcentajes debían publicarse a más tardar el 31 de diciembre de 2026.",
+        "fuente": "NAUTA Global Trade (26 de octubre de 2026) y Transporte.mx (diciembre de 2026). Conviene confirmar en el Diario Oficial si ya se publicaron."
+      },
+      {
+        "dato": "El artículo 154 da 10 días hábiles para pedir la sustitución del embargo: con diferencia menor al 20%, depósito en efectivo o en cuenta aduanera de garantía; con 20% o más, solo en efectivo.",
+        "fuente": "NAUTA Global Trade (26 de octubre de 2026)"
+      },
+      {
+        "dato": "Según el dictamen legislativo, entre 2025 y agosto de 2026 hubo 2.541 operaciones, con valor comercial superior a 1.586 millones de pesos, que no pudieron embargarse por quedar bajo el umbral del 50%.",
+        "fuente": "NAUTA Global Trade (26 de octubre de 2026), citando el dictamen. Cifra de segunda mano."
+      }
+    ],
+    "impacto": "Si importa de China a México, desde el 1 de enero una factura con un valor menor al de mercancías similares puede terminar en revisión y, según las reglas que publique la autoridad, en embargo. Respalde el valor con documentos coherentes antes de embarcar y confirme en el Diario Oficial las reglas complementarias. Las recomendaciones son de Linkit, no de las fuentes, y Linkit no garantiza despachos ni plazos.",
+    "servicio": {
+      "nombre": "Inspección preembarque y control de calidad",
+      "ruta": "/inspecciones",
+      "texto": "Con el equipo de Linkit en China revisamos el pedido y su documentación antes de que pagues el saldo y embarques, para que descripción, cantidades y factura coincidan con lo que se envía. El valor en aduana lo valida tu agente aduanal. Linkit no garantiza despachos ni resultados ante la aduana."
+    },
+    "tema": "regulatorio",
+    "fuente": {
+      "medio": "NAUTA Global Trade y CJ Aduanero",
+      "url": "https://www.nautaglobaltrade.com/blog/reforma-a-la-ley-aduanera-2027-que-cambia-en-el-embargo-por-valor-y-como-preparar-a-tu-empresa"
+    }
   }
 ]
