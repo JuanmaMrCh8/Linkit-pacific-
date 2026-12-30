@@ -5200,5 +5200,82 @@
       "medio": "NAUTA Global Trade y CJ Aduanero",
       "url": "https://www.nautaglobaltrade.com/blog/reforma-a-la-ley-aduanera-2027-que-cambia-en-el-embargo-por-valor-y-como-preparar-a-tu-empresa"
     }
+  },
+  {
+    "slug": "ecuador-isd-5-por-ciento-desde-17-diciembre-recalcula-cotizacion",
+    "titulo": "Ecuador: los productos importados con ISD reducido pasan a pagar 5% desde el 17 de diciembre; recalcula tu cotización",
+    "tituloCorto": "Ecuador: el ISD reducido vuelve a 5% desde el 17 de diciembre",
+    "fecha": "2026-12-30",
+    "categoria": "Importación",
+    "extracto": "Desde el 17 de diciembre de 2026, los productos importados que pagaban 2,5% de ISD (sectores productivos) o 0% (farmacéuticos) pagan la tarifa general de 5%. Qué cambió, por qué y qué revisar en tu cotización antes de pagar.",
+    "descripcionSeo": "Ecuador: desde el 17 de diciembre de 2026 las importaciones con ISD reducido pagan 5%. Qué cambió y cómo recalcular tu cotización antes de pagar.",
+    "tituloSeo": "Ecuador: ISD de importaciones vuelve a 5% desde el 17-dic",
+    "palabrasClave": [
+      "ISD importaciones Ecuador",
+      "tarifa reducida ISD 5%",
+      "importar de China a Ecuador",
+      "impuesto a la salida de divisas",
+      "recalcular cotización importación"
+    ],
+    "imagen": {
+      "src": "https://images.unsplash.com/photo-1773126378915-793b5c48fb38?q=80&w=1600&auto=format&fit=crop",
+      "alt": "Contenedores de carga apilados en un puerto con mucha actividad"
+    },
+    "imagen2": {
+      "src": "https://images.unsplash.com/photo-1761914410572-02614b575847?q=80&w=1400&auto=format&fit=crop",
+      "alt": "Escritorio con calculadora, gafas, gráficos y material de oficina"
+    },
+    "cuerpo": [
+      "Según Primicias (17 de diciembre de 2026), los productos importados que se beneficiaban de una tarifa reducida del Impuesto a la Salida de Divisas (ISD) pasan a pagar el 5%, la tarifa general, desde el 17 de diciembre de 2026. El cambio afecta a las subpartidas arancelarias de los sectores productivos y del sector farmacéutico.",
+      "El motivo es la derogatoria del Acuerdo Ministerial MPCEI-MPCEI-2026-0043-A, que contenía el listado de subpartidas beneficiarias. La derogatoria se publicó el 16 de diciembre y la medida entró en vigencia el 17, un día después de su publicación en el Registro Oficial. En la práctica, los productos de sectores productivos que pagaban 2,5% pasan a pagar 5%, y los farmacéuticos, que pagaban 0%, también pasan a 5%.",
+      "Según el experto tributario Idrián Estrella, citado por Primicias, el cupo máximo de USD 250 millones para las tarifas diferenciadas de 2026 ya se había usado en 97%, según informó el Ministerio de Desarrollo Económico y Productivo. La derogatoria no elimina la posibilidad de aplicar tarifas diferenciadas: deja sin efecto el listado de 2026. Para volver a beneficiarse en 2027 se necesitaría un nuevo cupo y un nuevo acuerdo ministerial con las subpartidas, y el propio experto señala que eso podría ocurrir en enero, sin que esté confirmado.",
+      "Una consideración de Linkit, no de la fuente: si una cotización o un presupuesto de importación se calculó con ISD de 2,5% o de 0%, quedó desactualizado. Conviene recalcular el costo total antes de pagar al proveedor y confirmar con tu agente de aduanas o tu asesor tributario qué tarifa aplica a tu subpartida."
+    ],
+    "guia": {
+      "titulo": "Tres cosas que revisar antes de pagar a tu proveedor en China",
+      "items": [
+        {
+          "titulo": "Recalcula el costo con la tarifa vigente",
+          "texto": "Rehaga la cotización con el ISD de 5% y compárela con la anterior. Si el margen cambia, conviene saberlo antes de pagar el anticipo o el saldo, no después del embarque."
+        },
+        {
+          "titulo": "Confirma tu subpartida y su tratamiento",
+          "texto": "El cambio dependía del listado de subpartidas beneficiarias. Pida a su agente de aduanas o asesor tributario que confirme la subpartida de su producto y la tarifa aplicable a la fecha de su pago."
+        },
+        {
+          "titulo": "Alinea la documentación con el pedido",
+          "texto": "Verifique que la descripción, las cantidades y los valores de la factura coincidan con lo que realmente se produce y se embarca. Una revisión previa evita sorpresas con el costo y con los documentos."
+        }
+      ]
+    },
+    "datos": [
+      {
+        "dato": "Desde el 17 de diciembre de 2026, los productos de sectores productivos que pagaban 2,5% de ISD pasan a pagar 5%; los del sector farmacéutico, que pagaban 0%, también pasan a 5%.",
+        "fuente": "Primicias (17 de diciembre de 2026)"
+      },
+      {
+        "dato": "La derogatoria del Acuerdo Ministerial MPCEI-MPCEI-2026-0043-A se publicó el 16 de diciembre de 2026 y la medida entró en vigencia el 17 de diciembre de 2026.",
+        "fuente": "Primicias (17 de diciembre de 2026)"
+      },
+      {
+        "dato": "El cupo máximo para las tarifas diferenciadas de 2026 fue de USD 250 millones y, según el Ministerio de Desarrollo Económico y Productivo, ya se había utilizado el 97%.",
+        "fuente": "Primicias (17 de diciembre de 2026), citando al experto tributario Idrián Estrella"
+      },
+      {
+        "dato": "El incentivo podría retomarse en enero de 2027 si se asigna un nuevo cupo fiscal y se emite otro acuerdo ministerial con las subpartidas beneficiarias. No está confirmado.",
+        "fuente": "Primicias (17 de diciembre de 2026), opinión del experto Idrián Estrella"
+      }
+    ],
+    "impacto": "Si importas a Ecuador, una cotización calculada con ISD de 2,5% o de 0% ya no refleja la tarifa general de 5% vigente desde el 17 de diciembre. Recalcula el costo total antes de pagar y confirma tu subpartida con tu agente de aduanas o asesor tributario. Las recomendaciones son de Linkit, no de la fuente, y Linkit no garantiza costos, despachos ni plazos.",
+    "servicio": {
+      "nombre": "Inspección preembarque y control de calidad",
+      "ruta": "/inspecciones",
+      "texto": "Con el equipo de Linkit en China revisamos el pedido y su documentación antes de que pagues el saldo y embarques, para que descripción, cantidades y factura coincidan con lo que se envía. La tarifa tributaria y el valor en aduana los confirma tu agente de aduanas o asesor. Linkit no garantiza despachos ni resultados ante la autoridad."
+    },
+    "tema": "importacion",
+    "fuente": {
+      "medio": "Primicias",
+      "url": "https://www.primicias.ec/economia/productos-importados-tarifa-reducida-isd-ecuador-139680/"
+    }
   }
 ]
