@@ -5277,5 +5277,82 @@
       "medio": "Primicias",
       "url": "https://www.primicias.ec/economia/productos-importados-tarifa-reducida-isd-ecuador-139680/"
     }
+  },
+  {
+    "slug": "china-cuotas-carne-vacuna-1-enero-2027-documentos-al-dia",
+    "titulo": "China: las cuotas de carne vacuna se renuevan el 1 de enero de 2027; ten los documentos al día",
+    "tituloCorto": "China: cuotas de carne vacuna se renuevan el 1 de enero de 2027",
+    "fecha": "2026-12-31",
+    "categoria": "Exportación",
+    "extracto": "China renueva el 1 de enero de 2027 sus cuotas de importación de carne vacuna: 2,742 millones de toneladas en total, con 521.000 t para Argentina y 331.000 t para Uruguay. Quien exporta fuera de cuota paga un recargo; qué revisar en carga y documentos.",
+    "descripcionSeo": "China renueva el 1-ene-2027 sus cuotas de carne vacuna (2,742 millones de t). Qué significa el recargo fuera de cuota y qué documentos revisar antes de exportar.",
+    "tituloSeo": "China: cuotas de carne vacuna se renuevan el 1-ene-2027",
+    "palabrasClave": [
+      "cuotas carne vacuna China 2027",
+      "exportar carne a China",
+      "recargo fuera de cuota China",
+      "cuota Argentina Uruguay carne China",
+      "control de carga exportación"
+    ],
+    "imagen": {
+      "src": "https://images.unsplash.com/photo-1577412032138-bbf147ceb80b?q=80&w=1600&auto=format&fit=crop",
+      "alt": "Ganado vacuno marrón en un campo verde bajo un cielo azul"
+    },
+    "imagen2": {
+      "src": "https://images.unsplash.com/photo-1578575437130-527eed3abbec?q=80&w=1400&auto=format&fit=crop",
+      "alt": "Buques de carga atracados en el muelle de un puerto durante el día"
+    },
+    "cuerpo": [
+      "Según el Informe Ganadero de APEA (17 de diciembre de 2026), las cuotas de importación de carne vacuna de China se renuevan el 1 de enero de 2027. Otras fuentes que reproducen las asignaciones oficiales coinciden en las cifras: el total para 2027 es de 2,742 millones de toneladas, con 521.000 toneladas para Argentina y 331.000 toneladas para Uruguay (Brasil tiene 1.128.000 toneladas).",
+      "Cuando un país agota su cuota, el producto adicional paga un recargo. Aquí las fuentes no coinciden: una publicación que cita al Servicio Agrícola Exterior del Departamento de Agricultura de Estados Unidos (USDA FAS) habla de un recargo adicional de 55% desde el tercer día después de agotarse la cuota, mientras que el informe de APEA indica que el recargo sobre cuota sería de 45% en 2027 (55% en 2026). Conviene confirmar la cifra vigente con tu agente o asesor antes de calcular costos.",
+      "APEA también espera que Brasil agote su cuota hacia mayo o junio de 2027. Es una expectativa de un informe gremial, no un dato confirmado. Lo que sí está claro es que las cuotas se reinician cada año y que el calendario importa: quien embarca antes del agotamiento de la cuota de su país evita el recargo.",
+      "Una consideración de Linkit, no de las fuentes: exportar fuera de cuota encarece el producto, y un embarque con documentos que no coinciden con la carga puede retrasarse justo cuando el tiempo cuenta. Por eso conviene revisar documentos y carga con anticipación."
+    ],
+    "guia": {
+      "titulo": "Tres cosas que revisar antes de embarcar carne a China en 2027",
+      "items": [
+        {
+          "titulo": "Confirma cuánta cuota queda para tu país",
+          "texto": "Las cuotas reinician el 1 de enero. Consulta con tu agente o con el gremio cuánta cuota queda disponible y cómo se está usando, para planificar el calendario de embarques."
+        },
+        {
+          "titulo": "Pregunta por el recargo vigente",
+          "texto": "Las fuentes citan 45% y 55% para el recargo fuera de cuota. Confirma la cifra aplicable a tu fecha de embarque antes de cerrar precios con tu comprador."
+        },
+        {
+          "titulo": "Alinea documentos y carga",
+          "texto": "Verifica que la descripción, las cantidades y los valores de los documentos coincidan con lo que realmente se embarca. Una revisión previa evita retrasos y costos inesperados."
+        }
+      ]
+    },
+    "datos": [
+      {
+        "dato": "Las cuotas de China para la carne vacuna se renuevan el 1 de enero de 2027; el total de 2027 es de 2,742 millones de toneladas, con 521.000 t para Argentina y 331.000 t para Uruguay.",
+        "fuente": "APEA / Informe Ganadero (17 de diciembre de 2026); asignaciones también publicadas por AgroLatam (8 de enero de 2026)"
+      },
+      {
+        "dato": "Brasil tiene asignadas 1.128.000 toneladas para 2027, y el total sube 2% frente a 2026 (2,688 millones de toneladas).",
+        "fuente": "AgroLatam (8 de enero de 2026); Cholila Online (28 de diciembre de 2026)"
+      },
+      {
+        "dato": "Recargo fuera de cuota: 55% desde el tercer día después de agotarse la cuota, según una publicación que cita al USDA FAS; el informe de APEA indica 45% para 2027 (55% en 2026). Las fuentes no coinciden.",
+        "fuente": "Cholila Online (28 de diciembre de 2026), citando al USDA FAS; APEA / Informe Ganadero (17 de diciembre de 2026)"
+      },
+      {
+        "dato": "Se espera que Brasil agote su cuota hacia mayo-junio de 2027. Es una expectativa, no un hecho confirmado.",
+        "fuente": "APEA / Informe Ganadero (17 de diciembre de 2026)"
+      }
+    ],
+    "impacto": "Si exportas carne vacuna a China, el 1 de enero se reinicia la cuota anual de tu país y el calendario de embarques pasa a ser un factor de costo. Confirma el recargo aplicable y mantén los documentos alineados con la carga. Las recomendaciones son de Linkit, no de las fuentes, y Linkit no garantiza costos, despachos ni plazos.",
+    "servicio": {
+      "nombre": "Inspección preembarque y control de calidad",
+      "ruta": "/inspecciones",
+      "texto": "Revisamos el pedido y su documentación antes del embarque, para que descripción, cantidades y valores coincidan con lo que se envía. El tratamiento de la cuota y del recargo lo confirma tu agente de aduanas o asesor. Linkit no garantiza despachos ni resultados ante la autoridad."
+    },
+    "tema": "exportacion",
+    "fuente": {
+      "medio": "Cholila Online, citando al USDA FAS (APEA / Informe Ganadero como fuente primaria)",
+      "url": "https://cholilaonline.ar/2026/12/china-importara-toneladas-de-carne-en-2027.html"
+    }
   }
 ]
